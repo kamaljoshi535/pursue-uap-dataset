@@ -1,0 +1,522 @@
+record_id,official_id,title,raw_title,type,agency,release,release_date,dvids_video_id
+R01-001,,18_100754_ General 1946-7_Vol_2,18_100754_ General 1946-7_Vol_2,PDF,Department of War,R01,2026-05-08,
+R01-002,,18_6369445_General_1948_Vol_1,18_6369445_General_1948_Vol_1,PDF,Department of War,R01,2026-05-08,
+R01-003,,255_413270_UFO's_and_Defense_What_Should_we_Prepare_For,255_413270_UFO's_and_Defense_What_Should_we_Prepare_For,PDF,NASA,R01,2026-05-08,
+R01-004,,331_120752_Numeric_Files_1944–1945_37153_German_Armament_Equipment_Documents,331_120752_Numeric_Files_1944–1945_37153_German_Armament_Equipment_Documents,PDF,Department of War,R01,2026-05-08,
+R01-005,,341_110448_Records_Relating_to_the_Collection_and_Dissemination_of_Intelligence_1948-1955-TS_CONT_No.2_2-5300-2-5399,341_110448_Records_Relating_to_the_Collection_and_Dissemination_of_Intelligence_1948-1955-TS_CONT_No.2_2-5300-2-5399,PDF,Department of War,R01,2026-05-08,
+R01-006,,"341_110677_Numerical_File,_5-2500","341_110677_Numerical_File,_5-2500",PDF,Department of War,R01,2026-05-08,
+R01-007,,342_HS1-416511228_319.1 Flying Discs 1949,342_HS1-416511228_319.1 Flying Discs 1949,PDF,Department of War,R01,2026-05-08,
+R01-008,,38_143685_box_Incident_Summaries_101-172,38_143685_box_Incident_Summaries_101-172,PDF,Department of War,R01,2026-05-08,
+R01-009,,38_143685_box_Incident_Summaries_173-233,38_143685_box_Incident_Summaries_173-233,PDF,Department of War,R01,2026-05-08,
+R01-010,,38_143685_box7_Incident_Summaries_1-100,38_143685_box7_Incident_Summaries_1-100,PDF,Department of War,R01,2026-05-08,
+R01-011,,59_214434_SP 16 [7.18.1963],59_214434_SP 16 [7.18.1963],PDF,Department of State,R01,2026-05-08,
+R01-012,,59_64634_711.5612[7-2852,59_64634_711.5612[7-2852,PDF,Department of State,R01,2026-05-08,
+R01-013,,65_HS1-101634279_100-DE-18221_Serial_844,65_HS1-101634279_100-DE-18221_Serial_844,PDF,FBI,R01,2026-05-08,
+R01-014,,65_HS1-101634279_100-DE-26505,65_HS1-101634279_100-DE-26505,PDF,FBI,R01,2026-05-08,
+R01-015,,65_HS1-834228961_62-HQ-83894_Section_001,65_HS1-834228961_62-HQ-83894_Section_001,PDF,FBI,R01,2026-05-08,
+R01-016,,65_HS1-834228961_62-HQ-83894_Section_002,65_HS1-834228961_62-HQ-83894_Section_002,PDF,FBI,R01,2026-05-08,
+R01-017,,65_HS1-834228961_62-HQ-83894_Section_003,65_HS1-834228961_62-HQ-83894_Section_003,PDF,FBI,R01,2026-05-08,
+R01-018,,65_HS1-834228961_62-HQ-83894_Section_004,65_HS1-834228961_62-HQ-83894_Section_004,PDF,FBI,R01,2026-05-08,
+R01-019,,65_HS1-834228961_62-HQ-83894_Section_005,65_HS1-834228961_62-HQ-83894_Section_005,PDF,FBI,R01,2026-05-08,
+R01-020,,65_HS1-834228961_62-HQ-83894_Section_006,65_HS1-834228961_62-HQ-83894_Section_006,PDF,FBI,R01,2026-05-08,
+R01-021,,65_HS1-834228961_62-HQ-83894_Section_007,65_HS1-834228961_62-HQ-83894_Section_007,PDF,FBI,R01,2026-05-08,
+R01-022,,65_HS1-834228961_62-HQ-83894_Section_008,65_HS1-834228961_62-HQ-83894_Section_008,PDF,FBI,R01,2026-05-08,
+R01-023,,65_HS1-834228961_62-HQ-83894_Section_009,65_HS1-834228961_62-HQ-83894_Section_009,PDF,FBI,R01,2026-05-08,
+R01-024,,65_HS1-834228961_62-HQ-83894_Section_010,65_HS1-834228961_62-HQ-83894_Section_010,PDF,FBI,R01,2026-05-08,
+R01-025,,65_HS1-834228961_62-HQ-83894_Serial_130,65_HS1-834228961_62-HQ-83894_Serial_130,PDF,FBI,R01,2026-05-08,
+R01-026,,65_HS1-834228961_62-HQ-83894_Serial_153,65_HS1-834228961_62-HQ-83894_Serial_153,PDF,FBI,R01,2026-05-08,
+R01-027,,65_HS1-834228961_62-HQ-83894_Serial_164,65_HS1-834228961_62-HQ-83894_Serial_164,PDF,FBI,R01,2026-05-08,
+R01-028,,65_HS1-834228961_62-HQ-83894_Serial_220,65_HS1-834228961_62-HQ-83894_Serial_220,PDF,FBI,R01,2026-05-08,
+R01-029,,65_HS1-834228961_62-HQ-83894_Serial_403,65_HS1-834228961_62-HQ-83894_Serial_403,PDF,FBI,R01,2026-05-08,
+R01-030,,65_HS1-834228961_62-HQ-83894_Serial_438,65_HS1-834228961_62-HQ-83894_Serial_438,PDF,FBI,R01,2026-05-08,
+R01-031,,65_HS1-834228961_62-HQ-83894_Serial_449,65_HS1-834228961_62-HQ-83894_Serial_449,PDF,FBI,R01,2026-05-08,
+R01-032,,65_HS1-834228961_62-HQ-83894_SUB_A,65_HS1-834228961_62-HQ-83894_SUB_A,PDF,FBI,R01,2026-05-08,
+R01-033,,FBI Photo A001,FBI Photo A001,IMG,FBI,R01,2026-05-08,1006111
+R01-034,,FBI Photo A002,FBI Photo A002,IMG,FBI,R01,2026-05-08,
+R01-035,,FBI Photo A003,FBI Photo A003,IMG,FBI,R01,2026-05-08,
+R01-036,,FBI Photo A004,FBI Photo A004,IMG,FBI,R01,2026-05-08,
+R01-037,,FBI Photo A005,FBI Photo A005,IMG,FBI,R01,2026-05-08,
+R01-038,,FBI Photo A006,FBI Photo A006,IMG,FBI,R01,2026-05-08,
+R01-039,,FBI Photo A007,FBI Photo A007,IMG,FBI,R01,2026-05-08,
+R01-040,,FBI Photo A008,FBI Photo A008,IMG,FBI,R01,2026-05-08,
+R01-041,,FBI Photo B001,FBI Photo B001,PDF,FBI,R01,2026-05-08,
+R01-042,,FBI Photo B002,FBI Photo B002,PDF,FBI,R01,2026-05-08,
+R01-043,,FBI Photo B003,FBI Photo B003,PDF,FBI,R01,2026-05-08,
+R01-044,,FBI Photo B004,FBI Photo B004,PDF,FBI,R01,2026-05-08,
+R01-045,,FBI Photo B005,FBI Photo B005,PDF,FBI,R01,2026-05-08,
+R01-046,,FBI Photo B006,FBI Photo B006,PDF,FBI,R01,2026-05-08,
+R01-047,,FBI Photo B007,FBI Photo B007,PDF,FBI,R01,2026-05-08,
+R01-048,,FBI Photo B008,FBI Photo B008,PDF,FBI,R01,2026-05-08,
+R01-049,,FBI Photo B009,FBI Photo B009,PDF,FBI,R01,2026-05-08,
+R01-050,,FBI Photo B010,FBI Photo B010,PDF,FBI,R01,2026-05-08,
+R01-051,,FBI Photo B011,FBI Photo B011,PDF,FBI,R01,2026-05-08,
+R01-052,,FBI Photo B012,FBI Photo B012,PDF,FBI,R01,2026-05-08,
+R01-053,,FBI Photo B013,FBI Photo B013,PDF,FBI,R01,2026-05-08,
+R01-054,,FBI Photo B014,FBI Photo B014,PDF,FBI,R01,2026-05-08,
+R01-055,,FBI Photo B015,FBI Photo B015,PDF,FBI,R01,2026-05-08,
+R01-056,,FBI Photo B016,FBI Photo B016,PDF,FBI,R01,2026-05-08,
+R01-057,,FBI Photo B017,FBI Photo B017,PDF,FBI,R01,2026-05-08,
+R01-058,,FBI Photo B018,FBI Photo B018,PDF,FBI,R01,2026-05-08,
+R01-059,,FBI Photo B019,FBI Photo B019,PDF,FBI,R01,2026-05-08,
+R01-060,,FBI Photo B020,FBI Photo B020,PDF,FBI,R01,2026-05-08,
+R01-061,,FBI Photo B021,FBI Photo B021,PDF,FBI,R01,2026-05-08,
+R01-062,,FBI Photo B022,FBI Photo B022,PDF,FBI,R01,2026-05-08,
+R01-063,,FBI Photo B023,FBI Photo B023,PDF,FBI,R01,2026-05-08,
+R01-064,,FBI Photo B024,FBI Photo B024,PDF,FBI,R01,2026-05-08,
+R01-065,,FBI September 2023 Sighting - Composite Sketch,FBI September 2023 Sighting - Composite Sketch,PDF,FBI,R01,2026-05-08,
+R01-066,,FBI September 2023 Sighting - Serial 003,FBI September 2023 Sighting - Serial 003,PDF,FBI,R01,2026-05-08,
+R01-067,,FBI September 2023 Sighting - Serial 004,FBI September 2023 Sighting - Serial 004,PDF,FBI,R01,2026-05-08,
+R01-068,,FBI September 2023 Sighting - Serial 005,FBI September 2023 Sighting - Serial 005,PDF,FBI,R01,2026-05-08,
+R01-069,,"State Department UAP Cable 001, Papua New Guinea, January 28, 1985","State Department UAP Cable 001, Papua New Guinea, January 28, 1985",PDF,Department of State,R01,2026-05-08,
+R01-070,,"State Department UAP Cable 002, Kazakhstan, January 31, 1994","State Department UAP Cable 002, Kazakhstan, January 31, 1994",PDF,Department of State,R01,2026-05-08,
+R01-071,,"State Department UAP Cable 003, Tbilisi, Georgia, October 30, 2001","State Department UAP Cable 003, Tbilisi, Georgia, October 30, 2001",PDF,Department of State,R01,2026-05-08,
+R01-072,,"State Department UAP Cable 004, Ashgabat, Turkmenistan, November 5, 2004","State Department UAP Cable 004, Ashgabat, Turkmenistan, November 5, 2004",PDF,Department of State,R01,2026-05-08,
+R01-073,,"State Department UAP Cable 005, Mexico, September 16, 2003","State Department UAP Cable 005, Mexico, September 16, 2003",PDF,Department of State,R01,2026-05-08,
+R01-074,,USPER Statement about UAP Sighting,USPER Statement about UAP Sighting,PDF,FBI,R01,2026-05-08,
+R01-075,,Western US Event,Western US Event,PDF,Department of War,R01,2026-05-08,
+R01-076,DOW-UAP-D003,"Mission Report, Arabian Gulf, 2020","DOW-UAP-D003, Mission Report, Arabian Gulf, 2020",PDF,Department of War,R01,2026-05-08,
+R01-077,DOW-UAP-D004,"Mission Report, Arabian Gulf, 2020","DOW-UAP-D004, Mission Report, Arabian Gulf, 2020",PDF,Department of War,R01,2026-05-08,
+R01-078,DOW-UAP-D005,"Mission Report, Arabian Gulf, 2020","DOW-UAP-D005, Mission Report, Arabian Gulf, 2020",PDF,Department of War,R01,2026-05-08,
+R01-079,DOW-UAP-D006,"Mission Report, Arabian Gulf, 2020","DOW-UAP-D006, Mission Report, Arabian Gulf, 2020",PDF,Department of War,R01,2026-05-08,
+R01-080,DOW-UAP-D007,"Mission Report, Arabian Gulf, 2020","DOW-UAP-D007, Mission Report, Arabian Gulf, 2020",PDF,Department of War,R01,2026-05-08,
+R01-081,DOW-UAP-D008,"Mission Report, Djibouti, 2025","DOW-UAP-D008, Mission Report, Djibouti, 2025",PDF,Department of War,R01,2026-05-08,
+R01-082,DOW-UAP-D010,"Mission Report, Middle East, May 2022","DOW-UAP-D010, Mission Report, Middle East, May 2022",PDF,Department of War,R01,2026-05-08,1006056
+R01-083,DOW-UAP-D012,"Mission Report, Iraq, May 2022","DOW-UAP-D012, Mission Report, Iraq, May 2022",PDF,Department of War,R01,2026-05-08,
+R01-084,DOW-UAP-D014,"Mission Report, Iraq, May 2022","DOW-UAP-D014, Mission Report, Iraq, May 2022",PDF,Department of War,R01,2026-05-08,1006059
+R01-085,DOW-UAP-D016,"Mission Report, Syria, July 2022","DOW-UAP-D016, Mission Report, Syria, July 2022",PDF,Department of War,R01,2026-05-08,1006060
+R01-086,DOW-UAP-D018,"Mission Report, Iraq, December 2022","DOW-UAP-D018, Mission Report, Iraq, December 2022",PDF,Department of War,R01,2026-05-08,1006062
+R01-087,DOW-UAP-D019,"Mission Report, Syria, February 21, 2023","DOW-UAP-D019, Mission Report, Syria, February 21, 2023",PDF,Department of War,R01,2026-05-08,
+R01-088,DOW-UAP-D020,"Mission Report, Iraq, 2023","DOW-UAP-D020, Mission Report, Iraq, 2023",PDF,Department of War,R01,2026-05-08,
+R01-089,DOW-UAP-D023,"Mission Report, United Arab Emirates, October 2023","DOW-UAP-D023, Mission Report, United Arab Emirates, October 2023",PDF,Department of War,R01,2026-05-08,1006063
+R01-090,DOW-UAP-D025,"Mission Report, Greece, January 2024","DOW-UAP-D025, Mission Report, Greece, January 2024",PDF,Department of War,R01,2026-05-08,
+R01-091,DOW-UAP-D027,"Mission Report, United Arab Emirates, October 2023","DOW-UAP-D027, Mission Report, United Arab Emirates, October 2023",PDF,Department of War,R01,2026-05-08,
+R01-092,DOW-UAP-D028,"Mission Report, Iraq, September 2024","DOW-UAP-D028, Mission Report, Iraq, September 2024",PDF,Department of War,R01,2026-05-08,
+R01-093,DOW-UAP-D032,"Mission Report, Syria, October 2024","DOW-UAP-D032, Mission Report, Syria, October 2024",PDF,Department of War,R01,2026-05-08,1006076
+R01-094,DOW-UAP-D033,"Mission Report, Greece, October 2023","DOW-UAP-D033, Mission Report, Greece, October 2023",PDF,Department of War,R01,2026-05-08,1006080
+R01-095,DOW-UAP-D035,"Mission Report, Greece, October 2023","DOW-UAP-D035, Mission Report, Greece, October 2023",PDF,Department of War,R01,2026-05-08,1006082
+R01-096,DOW-UAP-D038,"Range Fouler Debrief, Middle East, May 2020","DOW-UAP-D038, Range Fouler Debrief, Middle East, May 2020",PDF,Department of War,R01,2026-05-08,1006083
+R01-097,DOW-UAP-D042,"Range Fouler Debrief, Arabian Gulf, 2023","DOW-UAP-D042, Range Fouler Debrief, Arabian Gulf, 2023",PDF,Department of War,R01,2026-05-08,
+R01-098,DOW-UAP-D044,"Range Fouler Reporting Form, Gulf of Aden, October 2020","DOW-UAP-D044, Range Fouler Reporting Form, Gulf of Aden, October 2020",PDF,Department of War,R01,2026-05-08,
+R01-099,DOW-UAP-D048,"Department of the Air Force Report, 1996","DOW-UAP-D048, Department of the Air Force Report, 1996",PDF,Department of War,R01,2026-05-08,
+R01-100,DOW-UAP-D049,"Launch Summary, Vandenberg AFB, 2000","DOW-UAP-D049, Launch Summary, Vandenberg AFB, 2000",PDF,Department of War,R01,2026-05-08,
+R01-101,DOW-UAP-D050,"Email Correspondence, INDOPACOM, April 2025","DOW-UAP-D050, Email Correspondence, INDOPACOM, April 2025",PDF,Department of War,R01,2026-05-08,
+R01-102,DOW-UAP-D051,"Email Correspondence, Pacific Time Zone, March 2023","DOW-UAP-D051, Email Correspondence, Pacific Time Zone, March 2023",PDF,Department of War,R01,2026-05-08,
+R01-103,DOW-UAP-D052,"Email Correspondence, NA, August 2024","DOW-UAP-D052, Email Correspondence, NA, August 2024",PDF,Department of War,R01,2026-05-08,
+R01-104,DOW-UAP-D054,"Mission Report, Mediterranean Sea, NA","DOW-UAP-D054, Mission Report, Mediterranean Sea, NA",PDF,Department of War,R01,2026-05-08,
+R01-105,DOW-UAP-D055,"Mission Report, Syria, November 2016","DOW-UAP-D055, Mission Report, Syria, November 2016",PDF,Department of War,R01,2026-05-08,
+R01-106,DOW-UAP-D056,"Range Fouler Debrief, Arabian Sea, August 2020","DOW-UAP-D056, Range Fouler Debrief, Arabian Sea, August 2020",PDF,Department of War,R01,2026-05-08,
+R01-107,DOW-UAP-D057,"Range Fouler Reporting Form, Gulf of Aden, September 2020","DOW-UAP-D057, Range Fouler Reporting Form, Gulf of Aden, September 2020",PDF,Department of War,R01,2026-05-08,
+R01-108,DOW-UAP-D058,"Range Fouler Debrief, NA, October 2020","DOW-UAP-D058, Range Fouler Debrief, NA, October 2020",PDF,Department of War,R01,2026-05-08,
+R01-109,DOW-UAP-D060,"Mission Report, Arabian Gulf, August 2020","DOW-UAP-D060, Mission Report, Arabian Gulf, August 2020",PDF,Department of War,R01,2026-05-08,
+R01-110,DOW-UAP-D061,"Mission Report, Arabian Gulf, August 2020","DOW-UAP-D061, Mission Report, Arabian Gulf, August 2020",PDF,Department of War,R01,2026-05-08,
+R01-111,DOW-UAP-D062,"Mission Report, Strait of Hormuz, September 2020","DOW-UAP-D062, Mission Report, Strait of Hormuz, September 2020",PDF,Department of War,R01,2026-05-08,
+R01-112,DOW-UAP-D063,"Mission Report, Strait of Hormuz, October 2020","DOW-UAP-D063, Mission Report, Strait of Hormuz, October 2020",PDF,Department of War,R01,2026-05-08,
+R01-113,DOW-UAP-D064,"Mission Report, Iran, November 2020","DOW-UAP-D064, Mission Report, Iran, November 2020",PDF,Department of War,R01,2026-05-08,
+R01-114,DOW-UAP-D065,"Mission Report, Arabian Gulf, July 2020","DOW-UAP-D065, Mission Report, Arabian Gulf, July 2020",PDF,Department of War,R01,2026-05-08,
+R01-115,DOW-UAP-D074,"Mission Report, Syria, November 2023","DOW-UAP-D074, Mission Report, Syria, November 2023",PDF,Department of War,R01,2026-05-08,
+R01-116,DOW-UAP-D075,"Mission Report, Gulf of Aden, July 2024","DOW-UAP-D075, Mission Report, Gulf of Aden, July 2024",PDF,Department of War,R01,2026-05-08,
+R01-117,DOW-UAP-PR019,"Unresolved UAP Report, Middle East, May 2022","DOW-UAP-PR019, Unresolved UAP Report, Middle East, May 2022",VID,Department of War,R01,2026-05-08,1006056
+R01-118,DOW-UAP-PR020,"Unresolved UAP Report, Kuwait, May 2022","DOW-UAP-PR020, Unresolved UAP Report, Kuwait, May 2022",PDF,Department of War,R01,2026-05-08,
+R01-119,DOW-UAP-PR021,"Unresolved UAP Report, Iraq, May 2022","DOW-UAP-PR021, Unresolved UAP Report, Iraq, May 2022",VID,Department of War,R01,2026-05-08,1006059
+R01-120,DOW-UAP-PR022,"Unresolved UAP Report, Syria, July 2022","DOW-UAP-PR022, Unresolved UAP Report, Syria, July 2022",VID,Department of War,R01,2026-05-08,1006060
+R01-121,DOW-UAP-PR023,"Unresolved UAP Report, Iraq, December 2022","DOW-UAP-PR023, Unresolved UAP Report, Iraq, December 2022",VID,Department of War,R01,2026-05-08,1006062
+R01-122,DOW-UAP-PR026,"Unresolved UAP Report, United Arab Emirates, October 2023","DOW-UAP-PR026, Unresolved UAP Report, United Arab Emirates, October 2023",VID,Department of War,R01,2026-05-08,1006063
+R01-123,DOW-UAP-PR027,"Unresolved UAP Report, United Arab Emirates, October 2023","DOW-UAP-PR027, Unresolved UAP Report, United Arab Emirates, October 2023",VID,Department of War,R01,2026-05-08,1006067
+R01-124,DOW-UAP-PR028,"Unresolved UAP Report, Greece, January 2024","DOW-UAP-PR028, Unresolved UAP Report, Greece, January 2024",VID,Department of War,R01,2026-05-08,1006073
+R01-125,DOW-UAP-PR029,"Unresolved UAP Report, United Arab Emirates, June 2024","DOW-UAP-PR029, Unresolved UAP Report, United Arab Emirates, June 2024",VID,Department of War,R01,2026-05-08,1006074
+R01-126,DOW-UAP-PR031,"Unresolved UAP Report, Syria, October 2024","DOW-UAP-PR031, Unresolved UAP Report, Syria, October 2024",VID,Department of War,R01,2026-05-08,1006076
+R01-127,DOW-UAP-PR032,"Unresolved UAP Report, Syria, October 2024","DOW-UAP-PR032, Unresolved UAP Report, Syria, October 2024",VID,Department of War,R01,2026-05-08,1006078
+R01-128,DOW-UAP-PR033,"Unresolved UAP Report, Syria, October 2024","DOW-UAP-PR033, Unresolved UAP Report, Syria, October 2024",VID,Department of War,R01,2026-05-08,1006079
+R01-129,DOW-UAP-PR034,"Unresolved UAP Report, Greece, October 2023","DOW-UAP-PR034, Unresolved UAP Report, Greece, October 2023",VID,Department of War,R01,2026-05-08,1006080
+R01-130,DOW-UAP-PR035,"Unresolved UAP Report, Greece, October 2023","DOW-UAP-PR035, Unresolved UAP Report, Greece, October 2023",VID,Department of War,R01,2026-05-08,1006082
+R01-131,DOW-UAP-PR036,"Unresolved UAP Report, Middle East, May 2020","DOW-UAP-PR036, Unresolved UAP Report, Middle East, May 2020",VID,Department of War,R01,2026-05-08,1006083
+R01-132,DOW-UAP-PR037,"Unresolved UAP Report, Middle East, 2020","DOW-UAP-PR037, Unresolved UAP Report, Middle East, 2020",VID,Department of War,R01,2026-05-08,1006087
+R01-133,DOW-UAP-PR038,"Unresolved UAP Report, Middle East, 2013","DOW-UAP-PR038, Unresolved UAP Report, Middle East, 2013",VID,Department of War,R01,2026-05-08,1006088
+R01-134,DOW-UAP-PR039,"Unresolved UAP Report, Middle East, 2020","DOW-UAP-PR039, Unresolved UAP Report, Middle East, 2020",VID,Department of War,R01,2026-05-08,1006089
+R01-135,DOW-UAP-PR040,"Unresolved UAP Report, Middle East, 2020","DOW-UAP-PR040, Unresolved UAP Report, Middle East, 2020",VID,Department of War,R01,2026-05-08,1006093
+R01-136,DOW-UAP-PR041,"Unresolved UAP Report, Middle East, 2020","DOW-UAP-PR041, Unresolved UAP Report, Middle East, 2020",VID,Department of War,R01,2026-05-08,1006094
+R01-137,DOW-UAP-PR042,"Unresolved UAP Report, Middle East, 2020","DOW-UAP-PR042, Unresolved UAP Report, Middle East, 2020",VID,Department of War,R01,2026-05-08,1006097
+R01-138,DOW-UAP-PR043,"Unresolved UAP Report, Africa, 2025","DOW-UAP-PR043, Unresolved UAP Report, Africa, 2025",VID,Department of War,R01,2026-05-08,1006159
+R01-139,DOW-UAP-PR044,"Unresolved UAP Report, Middle East, 2020","DOW-UAP-PR044, Unresolved UAP Report, Middle East, 2020",VID,Department of War,R01,2026-05-08,1006104
+R01-140,DOW-UAP-PR045,"Unresolved UAP Report, Middle East, 2020","DOW-UAP-PR045, Unresolved UAP Report, Middle East, 2020",VID,Department of War,R01,2026-05-08,1006105
+R01-141,DOW-UAP-PR046,"Unresolved UAP Report, INDOPACOM, 2024","DOW-UAP-PR046, Unresolved UAP Report, INDOPACOM, 2024",VID,Department of War,R01,2026-05-08,1006106
+R01-142,DOW-UAP-PR047,"Unresolved UAP Report, INDOPACOM, 2023","DOW-UAP-PR047, Unresolved UAP Report, INDOPACOM, 2023",VID,Department of War,R01,2026-05-08,1006107
+R01-143,DOW-UAP-PR048,"Unresolved UAP Report, INDOPACOM, 2024","DOW-UAP-PR048, Unresolved UAP Report, INDOPACOM, 2024",VID,Department of War,R01,2026-05-08,1006110
+R01-144,DOW-UAP-PR049,"Unresolved UAP Report, Department of the Army, 2026","DOW-UAP-PR049, Unresolved UAP Report, Department of the Army, 2026",VID,Department of War,R01,2026-05-08,1006111
+R01-145,NASA-UAP-D001,"Apollo 12 Transcript, 1969","NASA-UAP-D001, Apollo 12 Transcript, 1969",PDF,NASA,R01,2026-05-08,
+R01-146,NASA-UAP-D002,"Apollo 17 Transcript, 1972","NASA-UAP-D002, Apollo 17 Transcript, 1972",PDF,NASA,R01,2026-05-08,
+R01-147,NASA-UAP-D003,"Gemini 7 Transcript, 1965","NASA-UAP-D003, Gemini 7 Transcript, 1965",PDF,NASA,R01,2026-05-08,
+R01-148,NASA-UAP-D003A,"Gemini 7 Audio Excerpt, 1965","NASA-UAP-D003A, Gemini 7 Audio Excerpt, 1965",AUD,NASA,R01,2026-05-08,1006119
+R01-149,NASA-UAP-D004,"Apollo 11 Technical Crew Debriefing, 1969","NASA-UAP-D004, Apollo 11 Technical Crew Debriefing, 1969",PDF,NASA,R01,2026-05-08,
+R01-150,NASA-UAP-D005,"Apollo 17 Crew Debriefing for Science, 1973","NASA-UAP-D005, Apollo 17 Crew Debriefing for Science, 1973",PDF,NASA,R01,2026-05-08,
+R01-151,NASA-UAP-D006,"Apollo 17 Technical Crew Debriefing, 1973","NASA-UAP-D006, Apollo 17 Technical Crew Debriefing, 1973",PDF,NASA,R01,2026-05-08,
+R01-152,NASA-UAP-D007,Skylab Technical Crew Debriefing 1973,"NASA-UAP-D007, Skylab Technical Crew Debriefing 1973",PDF,NASA,R01,2026-05-08,
+R01-153,NASA-UAP-VM001,"Apollo 12, 1969","NASA-UAP-VM001, Apollo 12, 1969",IMG,NASA,R01,2026-05-08,
+R01-154,NASA-UAP-VM002,"Apollo 12, 1969","NASA-UAP-VM002, Apollo 12, 1969",IMG,NASA,R01,2026-05-08,
+R01-155,NASA-UAP-VM003,"Apollo 12, 1969","NASA-UAP-VM003, Apollo 12, 1969",IMG,NASA,R01,2026-05-08,
+R01-156,NASA-UAP-VM004,"Apollo 12, 1969","NASA-UAP-VM004, Apollo 12, 1969",IMG,NASA,R01,2026-05-08,
+R01-157,NASA-UAP-VM005,"Apollo 12, 1969","NASA-UAP-VM005, Apollo 12, 1969",IMG,NASA,R01,2026-05-08,
+R01-158,NASA-UAP-VM006,"Apollo 17, 1972","NASA-UAP-VM006, Apollo 17, 1972",IMG,NASA,R01,2026-05-08,
+R02-001,CIA-UAP-D001,"Intelligence Information Report, USSR, 1973","CIA-UAP-D001, Intelligence Information Report, USSR, 1973",PDF,CIA,R02,2026-05-22,
+R02-002,DOE-UAP-D001,Enhanced PANTEX Imagery,"DOE-UAP-D001, Enhanced PANTEX Imagery",PDF,Department of Energy,R02,2026-05-22,
+R02-003,DOE-UAP-D002,"James Tuck Correspondence, 1970s","DOE-UAP-D002, James Tuck Correspondence, 1970s",PDF,Department of Energy,R02,2026-05-22,
+R02-004,DOE-UAP-D003,"Pajarito Astronomers Invitation, 1986","DOE-UAP-D003, Pajarito Astronomers Invitation, 1986",PDF,Department of Energy,R02,2026-05-22,
+R02-005,DOW-UAP-D017,"UAP Reported at Sandia Base, 1948-1950","DOW-UAP-D017, UAP Reported at Sandia Base, 1948-1950",PDF,Department of War,R02,2026-05-22,
+R02-006,DOW-UAP-PR050,"""4 UAP Formation Iran 26 Aug 2022 over water [CALLSIGN]""","DOW-UAP-PR050, ""4 UAP Formation Iran 26 Aug 2022 over water [CALLSIGN]""",VID,Department of War,R02,2026-05-22,1007706
+R02-007,DOW-UAP-PR051,"""Syrian UAP instant acceleration""","DOW-UAP-PR051, ""Syrian UAP instant acceleration""",VID,Department of War,R02,2026-05-22,1007707
+R02-008,DOW-UAP-PR052,"""UAP USO Formation [CALLSIGN] (Mission)""","DOW-UAP-PR052, ""UAP USO Formation [CALLSIGN] (Mission)""",VID,Department of War,R02,2026-05-22,1007708
+R02-009,DOW-UAP-PR053,"""Cigar Shaped or Fast Spherical UAP clip 15 OCT 22""","DOW-UAP-PR053, ""Cigar Shaped or Fast Spherical UAP clip 15 OCT 22""",VID,Department of War,R02,2026-05-22,1007709
+R02-010,DOW-UAP-PR054,"""Spherical UAP Erratic movement [CALLSIGN] (Mission) 2022""","DOW-UAP-PR054, ""Spherical UAP Erratic movement [CALLSIGN] (Mission) 2022""",VID,Department of War,R02,2026-05-22,1007711
+R02-011,DOW-UAP-PR055,"""Spherical UAP over AFG in and out of clouds 23 Nov 2020""","DOW-UAP-PR055, ""Spherical UAP over AFG in and out of clouds 23 Nov 2020""",VID,Department of War,R02,2026-05-22,1007713
+R02-012,DOW-UAP-PR056,"""Spherical UAP pulsing over water [CALLSIGN]""","DOW-UAP-PR056, ""Spherical UAP pulsing over water [CALLSIGN]""",VID,Department of War,R02,2026-05-22,1007718
+R02-013,DOW-UAP-PR057a,"""Spherical UAP in clouds""","DOW-UAP-PR057a, ""Spherical UAP in clouds""",VID,Department of War,R02,2026-05-22,1007720
+R02-014,DOW-UAP-PR057b,"""[Platform] Observes UAP in East China Sea 05 JAN 2023 INDOPACOM""","DOW-UAP-PR057b, ""[Platform] Observes UAP in East China Sea 05 JAN 2023 INDOPACOM""",VID,Department of War,R02,2026-05-22,1007720
+R02-015,DOW-UAP-PR058,"""[CALLSIGN] (Mission) UAP""","DOW-UAP-PR058, ""[CALLSIGN] (Mission) UAP""",VID,Department of War,R02,2026-05-22,1007723
+R02-016,DOW-UAP-PR059,"""NAG UAP 1 Jun 20""","DOW-UAP-PR059, ""NAG UAP 1 Jun 20""",VID,Department of War,R02,2026-05-22,1007727
+R02-017,DOW-UAP-PR060,"""Spherical UAP [CALLSIGN] 2021/04/12 obj 2""","DOW-UAP-PR060, ""Spherical UAP [CALLSIGN] 2021/04/12 obj 2""",VID,Department of War,R02,2026-05-22,1007734
+R02-018,DOW-UAP-PR061,"""Spherical UAP [CALLSIGN] 2021/04/12 vid 0""","DOW-UAP-PR061, ""Spherical UAP [CALLSIGN] 2021/04/12 vid 0""",VID,Department of War,R02,2026-05-22,1007735
+R02-019,DOW-UAP-PR062,"""Spherical UAP [CALLSIGN] 2021/04/12 vid 1""","DOW-UAP-PR062, ""Spherical UAP [CALLSIGN] 2021/04/12 vid 1""",VID,Department of War,R02,2026-05-22,1007739
+R02-020,DOW-UAP-PR063,"""Spherical UAP [CALLSIGN] 2021/04/12 vid 2""","DOW-UAP-PR063, ""Spherical UAP [CALLSIGN] 2021/04/12 vid 2""",VID,Department of War,R02,2026-05-22,1007740
+R02-021,DOW-UAP-PR064,"""AFSOC Kabul UAP Jul 2017""","DOW-UAP-PR064, ""AFSOC Kabul UAP Jul 2017""",VID,Department of War,R02,2026-05-22,1007741
+R02-022,DOW-UAP-PR065,"""USCG C-144 Tyndall UAP 2 TIC TAC IR hot 24 April 2024""","DOW-UAP-PR065, ""USCG C-144 Tyndall UAP 2 TIC TAC IR hot 24 April 2024""",VID,Department of War,R02,2026-05-22,1007777
+R02-023,DOW-UAP-PR066,"""USCG C-144 Tyndall UAP 1 TIC TAC IR hot 24 April 2024""","DOW-UAP-PR066, ""USCG C-144 Tyndall UAP 1 TIC TAC IR hot 24 April 2024""",VID,Department of War,R02,2026-05-22,1007778
+R02-024,DOW-UAP-PR067,"""Multiple Spherical UAP USO near Sub. [CALLSIGN] 2022/03/25 in and out of water""","DOW-UAP-PR067, ""Multiple Spherical UAP USO near Sub. [CALLSIGN] 2022/03/25 in and out of water""",VID,Department of War,R02,2026-05-22,1007779
+R02-025,DOW-UAP-PR068,"""IIR 1 666 S0151 23/Video Footage of Unidentified Aerial Phenomenon (UAP) captured by fifth generation aircraft on 20 Jan 23""","DOW-UAP-PR068, ""IIR 1 666 S0151 23/Video Footage of Unidentified Aerial Phenomenon (UAP) captured by fifth generation aircraft on 20 Jan 23""",VID,Department of War,R02,2026-05-22,1007780
+R02-026,DOW-UAP-PR069,"""F/A-18 FLIR UAP""","DOW-UAP-PR069, ""F/A-18 FLIR UAP""",VID,Department of War,R02,2026-05-22,1007781
+R02-027,DOW-UAP-PR070,"""IIR 1 655 S0301 23/Eglin AFB Aircrew Observed Unidentified Aerial Phenomena (UAP) on 13 Feb 23""","DOW-UAP-PR070, ""IIR 1 655 S0301 23/Eglin AFB Aircrew Observed Unidentified Aerial Phenomena (UAP) on 13 Feb 23""",VID,Department of War,R02,2026-05-22,1007783
+R02-028,DOW-UAP-PR071,"""USAF ANG F-16C (callsign [CALLSIGN]) Shoots Down UAP over Lake Huron with [Weapon System], 12 Feb 2023""","DOW-UAP-PR071, ""USAF ANG F-16C (callsign [CALLSIGN]) Shoots Down UAP over Lake Huron with [Weapon System], 12 Feb 2023""",VID,Department of War,R02,2026-05-22,1007784
+R02-029,DOW-UAP-PR072,"""ADMINISTRATIVE REVISION: IIR 1777 J0032 22 Kazakhstan - UAP in the vicinity of Karaganda International Airport""","DOW-UAP-PR072, ""ADMINISTRATIVE REVISION: IIR 1777 J0032 22 Kazakhstan - UAP in the vicinity of Karaganda International Airport""",VID,Department of War,R02,2026-05-22,1007788
+R02-030,DOW-UAP-PR073,"IIR 1 655 S0053 23/Several Unidentified Aerial Phenomenon Encountered In The Vicinity of Columbus OH""","DOW-UAP-PR073, IIR 1 655 S0053 23/Several Unidentified Aerial Phenomenon Encountered In The Vicinity of Columbus OH""",VID,Department of War,R02,2026-05-22,1007790
+R02-031,DOW-UAP-PR074,"""[CALLSIGN] (Mission)HD_20220613""","DOW-UAP-PR074, ""[CALLSIGN] (Mission)HD_20220613""",VID,Department of War,R02,2026-05-22,1007791
+R02-032,DOW-UAP-PR075,"""09JUN2021 [Platform] observed UAP in the ECS""","DOW-UAP-PR075, ""09JUN2021 [Platform] observed UAP in the ECS""",VID,Department of War,R02,2026-05-22,1007795
+R02-033,DOW-UAP-PR076,"""03 January 2021 [CALLSIGN] (Mission) observes UAP""","DOW-UAP-PR076, ""03 January 2021 [CALLSIGN] (Mission) observes UAP""",VID,Department of War,R02,2026-05-22,1007804
+R02-034,DOW-UAP-PR077,"""2 November 2020 [CALLSIGN] [CALLSIGN] Observes and tracks UAP 1 of 2""","DOW-UAP-PR077, ""2 November 2020 [CALLSIGN] [CALLSIGN] Observes and tracks UAP 1 of 2""",VID,Department of War,R02,2026-05-22,1007809
+R02-035,DOW-UAP-PR078,"""2 November 2020 [CALLSIGN] [CALLSIGN] Observes and tracks UAP 2 of 2""","DOW-UAP-PR078, ""2 November 2020 [CALLSIGN] [CALLSIGN] Observes and tracks UAP 2 of 2""",VID,Department of War,R02,2026-05-22,1007812
+R02-036,DOW-UAP-PR079,"""29 October 2020 [CALLSIGN] (Mission) observes 3 fast moving UAP's""","DOW-UAP-PR079, ""29 October 2020 [CALLSIGN] (Mission) observes 3 fast moving UAP's""",VID,Department of War,R02,2026-05-22,1007816
+R02-037,DOW-UAP-PR080,"""20 October 2020 [CALLSIGN] [CALLSIGN] Observes UAP""","DOW-UAP-PR080, ""20 October 2020 [CALLSIGN] [CALLSIGN] Observes UAP""",VID,Department of War,R02,2026-05-22,1007803
+R02-038,DOW-UAP-PR081,"""18 Oct 2020 [CALLSIGN] observes UAP""","DOW-UAP-PR081, ""18 Oct 2020 [CALLSIGN] observes UAP""",VID,Department of War,R02,2026-05-22,1007805
+R02-039,DOW-UAP-PR082,"""16 OCT 2020 [CALLSIGN] views UAP""","DOW-UAP-PR082, ""16 OCT 2020 [CALLSIGN] views UAP""",VID,Department of War,R02,2026-05-22,1007807
+R02-040,DOW-UAP-PR083,"""7 October 2020 [CALLSIGN] observes UAP""","DOW-UAP-PR083, ""7 October 2020 [CALLSIGN] observes UAP""",VID,Department of War,R02,2026-05-22,1007808
+R02-041,DOW-UAP-PR084,"""17 Sept 2020 [CALLSIGN] observes UAP""","DOW-UAP-PR084, ""17 Sept 2020 [CALLSIGN] observes UAP""",VID,Department of War,R02,2026-05-22,1007810
+R02-042,DOW-UAP-PR085,"""16 Sept 2020 [CALLSIGN] [CALLSIGN] observes UAP""","DOW-UAP-PR085, ""16 Sept 2020 [CALLSIGN] [CALLSIGN] observes UAP""",VID,Department of War,R02,2026-05-22,1007796
+R02-043,DOW-UAP-PR086,"""UAP from Dec 2019 (East Coast)""","DOW-UAP-PR086, ""UAP from Dec 2019 (East Coast)""",VID,Department of War,R02,2026-05-22,1007797
+R02-044,DOW-UAP-PR087,"""05 September 2020 [CALLSIGN] UAP""","DOW-UAP-PR087, ""05 September 2020 [CALLSIGN] UAP""",VID,Department of War,R02,2026-05-22,1007799
+R02-045,DOW-UAP-PR088,"""31 AUG [CALLSIGN] [CALLSIGN] Observes UAP""","DOW-UAP-PR088, ""31 AUG [CALLSIGN] [CALLSIGN] Observes UAP""",VID,Department of War,R02,2026-05-22,1007800
+R02-046,DOW-UAP-PR089,"""31 AUG [CALLSIGN] [CALLSIGN] Observes UAP part2""","DOW-UAP-PR089, ""31 AUG [CALLSIGN] [CALLSIGN] Observes UAP part2""",VID,Department of War,R02,2026-05-22,1007712
+R02-047,DOW-UAP-PR090,"""24 AUG 2020 [CALLSIGN] (Mission) Observes UAP""","DOW-UAP-PR090, ""24 AUG 2020 [CALLSIGN] (Mission) Observes UAP""",VID,Department of War,R02,2026-05-22,1007719
+R02-048,DOW-UAP-PR091,"""21 AUG [CALLSIGN] Observes UAP in Persian Gulf""","DOW-UAP-PR091, ""21 AUG [CALLSIGN] Observes UAP in Persian Gulf""",VID,Department of War,R02,2026-05-22,1007716
+R02-049,DOW-UAP-PR092,"""08 AUG 2020 [CALLSIGN] [CALLSIGN] UAP observation""","DOW-UAP-PR092, ""08 AUG 2020 [CALLSIGN] [CALLSIGN] UAP observation""",VID,Department of War,R02,2026-05-22,1007715
+R02-050,DOW-UAP-PR093,"""May 05 2020 Gulf of Arabia [CALLSIGN] (Platform) Dual UAP""","DOW-UAP-PR093, ""May 05 2020 Gulf of Arabia [CALLSIGN] (Platform) Dual UAP""",VID,Department of War,R02,2026-05-22,1007721
+R02-051,DOW-UAP-PR094,"""[CALLSIGN] (Mission) - HD 2020-02-13""","DOW-UAP-PR094, ""[CALLSIGN] (Mission) - HD 2020-02-13""",VID,Department of War,R02,2026-05-22,1007722
+R02-052,DOW-UAP-PR095,"""May 05 2020 Gulf of Arabia [CALLSIGN] (Platform) Dual UAP""","DOW-UAP-PR095, ""May 05 2020 Gulf of Arabia [CALLSIGN] (Platform) Dual UAP""",VID,Department of War,R02,2026-05-22,1007725
+R02-053,DOW-UAP-PR096,"""HH11 03 July 2018 UAPs""","DOW-UAP-PR096, ""HH11 03 July 2018 UAPs""",VID,Department of War,R02,2026-05-22,1007726
+R02-054,DOW-UAP-PR097,"""Hi-Res: [CALLSIGN] Observes UAP on 25SEP19 at 2135Z""","DOW-UAP-PR097, ""Hi-Res: [CALLSIGN] Observes UAP on 25SEP19 at 2135Z""",VID,Department of War,R02,2026-05-22,1007728
+R02-055,DOW-UAP-PR098,"""UFOs in formation over Persian Gulf?""","DOW-UAP-PR098, ""UFOs in formation over Persian Gulf?""",VID,Department of War,R02,2026-05-22,1007737
+R02-056,DOW-UAP-PR099,"""Hi-Res: [CALLSIGN] Observes UAP on 25SEP19 at 1715Z""","DOW-UAP-PR099, ""Hi-Res: [CALLSIGN] Observes UAP on 25SEP19 at 1715Z""",VID,Department of War,R02,2026-05-22,1007738
+R02-057,NASA-UAP-D008,"Apollo 12 Medical Debriefing - Tape 12, 1969","NASA-UAP-D008, Apollo 12 Medical Debriefing - Tape 12, 1969",AUD,NASA,R02,2026-05-22,1007870
+R02-058,NASA-UAP-D009,"Apollo 17 Audio Excerpt, December 7, 1972","NASA-UAP-D009, Apollo 17 Audio Excerpt, December 7, 1972",AUD,NASA,R02,2026-05-22,1007872
+R02-059,NASA-UAP-D010,"Mercury Atlas 9 Audio Excerpt, May 15, 1963","NASA-UAP-D010, Mercury Atlas 9 Audio Excerpt, May 15, 1963",AUD,NASA,R02,2026-05-22,1007874
+R02-060,NASA-UAP-D011,"Mercury Atlas 9 Audio Excerpt, May 15, 1963","NASA-UAP-D011, Mercury Atlas 9 Audio Excerpt, May 15, 1963",AUD,NASA,R02,2026-05-22,1007876
+R02-061,NASA-UAP-D012,"Mercury Atlas 8 Audio Excerpt, October 3, 1962","NASA-UAP-D012, Mercury Atlas 8 Audio Excerpt, October 3, 1962",AUD,NASA,R02,2026-05-22,1007877
+R02-062,NASA-UAP-D013,"Mercury Atlas 7, May 24, 1962","NASA-UAP-D013, Mercury Atlas 7, May 24, 1962",AUD,NASA,R02,2026-05-22,1007879
+R02-063,NASA-UAP-D014,"Mercury-Redstone 4, July 21, 1961","NASA-UAP-D014, Mercury-Redstone 4, July 21, 1961",AUD,NASA,R02,2026-05-22,1007878
+R02-064,ODNI-UAP-D001,"USPER Narrative, Senior USIC Official","ODNI-UAP-D001, USPER Narrative, Senior USIC Official",PDF,Office of the Director of National Intelligence,R02,2026-05-22,
+R03-001,,DOW-UAP-D085_Transmission-of-CIA-Scientific-Advisory-Panel-Rept_1953,DOW-UAP-D085_Transmission-of-CIA-Scientific-Advisory-Panel-Rept_1953,PDF,Department of War,R03,2026-06-12,
+R03-002,CIA-UAP-002,"Scientific Advisory Panel on Unidentified Flying Objects, Report, 1952-1953","CIA-UAP-002, Scientific Advisory Panel on Unidentified Flying Objects, Report, 1952-1953",PDF,CIA,R03,2026-06-12,
+R03-003,CIA-UAP-003,"The Central Intelligence Agency and Overhead Reconnaissance; The U-2 and OXCART Programs, 1954-1974","CIA-UAP-003, The Central Intelligence Agency and Overhead Reconnaissance; The U-2 and OXCART Programs, 1954-1974",PDF,CIA,R03,2026-06-12,
+R03-004,CIA-UAP-004,CASE 17708 (CLOSED) and DR. Leon Davidson,"CIA-UAP-004, CASE 17708 (CLOSED) and DR. Leon Davidson",PDF,CIA,R03,2026-06-12,
+R03-005,CIA-UAP-005,German Scientist's Article on 'Flying Discs',"CIA-UAP-005, German Scientist's Article on 'Flying Discs'",PDF,CIA,R03,2026-06-12,
+R03-006,CIA-UAP-006,Sighting Of Unconventional Aircraft,"CIA-UAP-006, Sighting Of Unconventional Aircraft",PDF,CIA,R03,2026-06-12,
+R03-007,CIA-UAP-007,Current Status Of Unidentified Flying Objects (UFO) Project.,"CIA-UAP-007, Current Status Of Unidentified Flying Objects (UFO) Project.",PDF,CIA,R03,2026-06-12,
+R03-008,CIA-UAP-008,"Speculative Paper By N Kardashev and A Sakharov on Charged Mass in Space at Conference on Origins Of Life, Armenia, 6-8 September 1971/Low Scientific Level Of Other Soviet Papers","CIA-UAP-008, Speculative Paper By N Kardashev and A Sakharov on Charged Mass in Space at Conference on Origins Of Life, Armenia, 6-8 September 1971/Low Scientific Level Of Other Soviet Papers",PDF,CIA,R03,2026-06-12,
+R03-009,CIA-UAP-009,Unknown Flying Objects Observed Over Budapest,"CIA-UAP-009, Unknown Flying Objects Observed Over Budapest",PDF,CIA,R03,2026-06-12,
+R03-010,CIA-UAP-010,Report on Conversations with Soviet Scientists on Subject of Unidentified Flying Objects in the USSR,"CIA-UAP-010, Report on Conversations with Soviet Scientists on Subject of Unidentified Flying Objects in the USSR",PDF,CIA,R03,2026-06-12,
+R03-011,CIA-UAP-011,The Sary Shagan Weapons Testing Range,"CIA-UAP-011, The Sary Shagan Weapons Testing Range",PDF,CIA,R03,2026-06-12,
+R03-012,CIA-UAP-012,Combating Fatigue In Crewmembers,"CIA-UAP-012, Combating Fatigue In Crewmembers",PDF,CIA,R03,2026-06-12,
+R03-013,CIA-UAP-013,Report of Unusual Flying Object Sightings and Attendant Scientific Activity,"CIA-UAP-013, Report of Unusual Flying Object Sightings and Attendant Scientific Activity",PDF,CIA,R03,2026-06-12,
+R03-014,CIA-UAP-014,"British activity in the Field of ""Unidentified Flying Objects""","CIA-UAP-014, British activity in the Field of ""Unidentified Flying Objects""",PDF,CIA,R03,2026-06-12,
+R03-015,CIA-UAP-015,Project Blue Book Special Report No. 14 (Analysis of Reports of Unidentified Aerial Objects),"CIA-UAP-015, Project Blue Book Special Report No. 14 (Analysis of Reports of Unidentified Aerial Objects)",PDF,CIA,R03,2026-06-12,
+R03-016,CIA-UAP-016,"Sightings of Unidentified Flying Objects in Ladakh, Nepal, Sikkim and Bhutan","CIA-UAP-016, Sightings of Unidentified Flying Objects in Ladakh, Nepal, Sikkim and Bhutan",PDF,CIA,R03,2026-06-12,
+R03-017,CIA-UAP-017,Placement on High Alert Due to Perceived Aggressive Foreign Posturing,"CIA-UAP-017, Placement on High Alert Due to Perceived Aggressive Foreign Posturing",PDF,CIA,R03,2026-06-12,
+R03-018,CIA-UAP-018,Report of Unusual Flying Object Sightings and Attendant Scientific Activity,"CIA-UAP-018, Report of Unusual Flying Object Sightings and Attendant Scientific Activity",PDF,CIA,R03,2026-06-12,
+R03-019,CIA-UAP-019,Australian Dept of Defense Scientific and Intel Aspects of the UFO Problem,"CIA-UAP-019, Australian Dept of Defense Scientific and Intel Aspects of the UFO Problem",PDF,CIA,R03,2026-06-12,
+R03-020,DOW-UAP-D077,AARO Unresolved Case Analysis Update: Western United States Event,"DOW-UAP-D077, AARO Unresolved Case Analysis Update: Western United States Event",PDF,Department of War,R03,2026-06-12,
+R03-021,DOW-UAP-D078,Notional Map: Western United States Event,"DOW-UAP-D078, Notional Map: Western United States Event",PDF,Department of War,R03,2026-06-12,
+R03-022,DOW-UAP-D079,"Narrative Statement 1, Western United States Event, 2023","DOW-UAP-D079, Narrative Statement 1, Western United States Event, 2023",PDF,Department of War,R03,2026-06-12,
+R03-023,DOW-UAP-D080,"Narrative Statement 2, Western United States Event, 2023","DOW-UAP-D080, Narrative Statement 2, Western United States Event, 2023",PDF,Department of War,R03,2026-06-12,
+R03-024,DOW-UAP-D081,"Narrative Statement 3, Western United States Event, 2023","DOW-UAP-D081, Narrative Statement 3, Western United States Event, 2023",PDF,Department of War,R03,2026-06-12,
+R03-025,DOW-UAP-D082,"Narrative Statement 4, Western United States Event, 2023","DOW-UAP-D082, Narrative Statement 4, Western United States Event, 2023",PDF,Department of War,R03,2026-06-12,
+R03-026,DOW-UAP-D083,"Narrative Statement 5, Western United States Event, 2023","DOW-UAP-D083, Narrative Statement 5, Western United States Event, 2023",PDF,Department of War,R03,2026-06-12,
+R03-027,DOW-UAP-D084,US Army-Flying-Saucer-Study_1949,"DOW-UAP-D084, US Army-Flying-Saucer-Study_1949",PDF,Department of War,R03,2026-06-12,
+R03-028,DOW-UAP-D086,USNavy-Report-of-Flying-Discs_1948,"DOW-UAP-D086, USNavy-Report-of-Flying-Discs_1948",PDF,Department of War,R03,2026-06-12,
+R03-029,DOW-UAP-D087,"U.S. Air Force Analysis of Flying Objects in the United States, 1-100","DOW-UAP-D087, U.S. Air Force Analysis of Flying Objects in the United States, 1-100",PDF,Department of War,R03,2026-06-12,
+R03-030,DOW-UAP-D088,"U.S. Air Force Analysis of Flying Objects in the United States, 101-172","DOW-UAP-D088, U.S. Air Force Analysis of Flying Objects in the United States, 101-172",PDF,Department of War,R03,2026-06-12,
+R03-031,FBI-UAP-D001,"FD-302, Unresolved UAP Report, Colorado Springs, 2022","FBI-UAP-D001, FD-302, Unresolved UAP Report, Colorado Springs, 2022",PDF,FBI,R03,2026-06-12,
+R03-032,FBI-UAP-D002,"FD-1057, Unresolved UAP Report, Colorado Springs, 2022","FBI-UAP-D002, FD-1057, Unresolved UAP Report, Colorado Springs, 2022",PDF,FBI,R03,2026-06-12,
+R03-033,FBI-UAP-D003,"Digital Rendering, Unresolved UAP Report, Colorado Springs, 2022","FBI-UAP-D003, Digital Rendering, Unresolved UAP Report, Colorado Springs, 2022",PDF,FBI,R03,2026-06-12,
+R03-034,FBI-UAP-D004,"FD-1057-02, Northeastern United States, 2024","FBI-UAP-D004, FD-1057-02, Northeastern United States, 2024",PDF,FBI,R03,2026-06-12,
+R03-035,FBI-UAP-D005,"FD-1057-04, Northeastern United States, 2024","FBI-UAP-D005, FD-1057-04, Northeastern United States, 2024",PDF,FBI,R03,2026-06-12,
+R03-036,FBI-UAP-D006,"FD-1057-05, Northeastern United States, 2024","FBI-UAP-D006, FD-1057-05, Northeastern United States, 2024",PDF,FBI,R03,2026-06-12,
+R03-037,FBI-UAP-D007,"FD-1057-06, Northeastern United States, 2024","FBI-UAP-D007, FD-1057-06, Northeastern United States, 2024",PDF,FBI,R03,2026-06-12,
+R03-038,FBI-UAP-D008,"FD-1057-07, Northeastern United States, 2024","FBI-UAP-D008, FD-1057-07, Northeastern United States, 2024",PDF,FBI,R03,2026-06-12,
+R03-039,FBI-UAP-D009,"FD-302-67, “Northeastern Orb Sighting,” 2026","FBI-UAP-D009, FD-302-67, “Northeastern Orb Sighting,” 2026",PDF,FBI,R03,2026-06-12,
+R03-040,FBI-UAP-D010,"FD-302-71, “Northeastern Orb Sighting,” 2026","FBI-UAP-D010, FD-302-71, “Northeastern Orb Sighting,” 2026",PDF,FBI,R03,2026-06-12,
+R03-041,FBI-UAP-D011,"D/FBI Correspondence Referral, 1949","FBI-UAP-D011, D/FBI Correspondence Referral, 1949",PDF,FBI,R03,2026-06-12,
+R03-042,FBI-UAP-D012,"Newark Field Office, 1952-1967","FBI-UAP-D012, Newark Field Office, 1952-1967",PDF,FBI,R03,2026-06-12,
+R03-043,FBI-UAP-D013,"Washington State ‘UFO’ Investigation, 1952-1960","FBI-UAP-D013, Washington State ‘UFO’ Investigation, 1952-1960",PDF,FBI,R03,2026-06-12,
+R03-044,FBI-UAP-D014,"Digital Rendering, Narrative Statement 1-1, Western United States Event, 2023","FBI-UAP-D014, Digital Rendering, Narrative Statement 1-1, Western United States Event, 2023",IMG,FBI,R03,2026-06-12,
+R03-045,FBI-UAP-D015,"Digital Rendering, Narrative Statement 1-2, Western United States Event, 2023","FBI-UAP-D015, Digital Rendering, Narrative Statement 1-2, Western United States Event, 2023",IMG,FBI,R03,2026-06-12,
+R03-046,FBI-UAP-D016,"Digital Rendering, Narrative Statement 2-1, Western United States Event, 2023","FBI-UAP-D016, Digital Rendering, Narrative Statement 2-1, Western United States Event, 2023",IMG,FBI,R03,2026-06-12,
+R03-047,FBI-UAP-D017,"Digital Rendering, Narrative Statement 2-2, Western United States Event, 2023","FBI-UAP-D017, Digital Rendering, Narrative Statement 2-2, Western United States Event, 2023",IMG,FBI,R03,2026-06-12,
+R03-048,FBI-UAP-D018,"Digital Rendering, Narrative Statement 2-3, Western United States Event, 2023","FBI-UAP-D018, Digital Rendering, Narrative Statement 2-3, Western United States Event, 2023",IMG,FBI,R03,2026-06-12,
+R03-049,FBI-UAP-D019,"Digital Rendering, Narrative Statement 2-4, Western United States Event, 2023","FBI-UAP-D019, Digital Rendering, Narrative Statement 2-4, Western United States Event, 2023",IMG,FBI,R03,2026-06-12,
+R03-050,FBI-UAP-D020,"Digital Rendering, Narrative Statement 2-5, Western United States Event, 2023","FBI-UAP-D020, Digital Rendering, Narrative Statement 2-5, Western United States Event, 2023",IMG,FBI,R03,2026-06-12,
+R03-051,FBI-UAP-D021,"Digital Rendering, Narrative Statement 1-3, Western United States Event, 2023","FBI-UAP-D021, Digital Rendering, Narrative Statement 1-3, Western United States Event, 2023",IMG,FBI,R03,2026-06-12,
+R03-052,FBI-UAP-D022,"Digital Rendering, Narrative Statement 2-6, Western United States Event, 2026","FBI-UAP-D022, Digital Rendering, Narrative Statement 2-6, Western United States Event, 2026",IMG,FBI,R03,2026-06-12,
+R03-053,FBI-UAP-D023,"Digital Rendering, Narrative Statement 2-7, Western United States Event, 2023","FBI-UAP-D023, Digital Rendering, Narrative Statement 2-7, Western United States Event, 2023",IMG,FBI,R03,2026-06-12,
+R03-054,FBI-UAP-PR001,"“Triangle Orbs,” Northeastern United States, 2021","FBI-UAP-PR001, “Triangle Orbs,” Northeastern United States, 2021",VID,FBI,R03,2026-06-12,1010263
+R03-055,FBI-UAP-PR002,"“Red Orb Rotation,” Northeastern United States, 2022","FBI-UAP-PR002, “Red Orb Rotation,” Northeastern United States, 2022",VID,FBI,R03,2026-06-12,1010264
+R03-056,FBI-UAP-PR003,"“Orbs Over the Pond,” 2024","FBI-UAP-PR003, “Orbs Over the Pond,” 2024",VID,FBI,R03,2026-06-12,1010267
+R03-057,FBI-UAP-PR004,"“Northeastern Orb Sighting,” 2025","FBI-UAP-PR004, “Northeastern Orb Sighting,” 2025",VID,FBI,R03,2026-06-12,1010269
+R03-058,FBI-UAP-PR005,"Digital Recreation, Narrative Statement 3-1, Western United States Event, 2023","FBI-UAP-PR005, Digital Recreation, Narrative Statement 3-1, Western United States Event, 2023",VID,FBI,R03,2026-06-12,1010272
+R03-059,FBI-UAP-PR006,"Digital Recreation, Narrative Statement 3-2, Western United States Event, 2023","FBI-UAP-PR006, Digital Recreation, Narrative Statement 3-2, Western United States Event, 2023",VID,FBI,R03,2026-06-12,1010276
+R03-060,ICA-UAP-D001,"Analysis: Colorado Springs UAP Incident, 2022","ICA-UAP-D001, Analysis: Colorado Springs UAP Incident, 2022",PDF,Intelligence Community Agency,R03,2026-06-12,
+R03-061,NASA-UAP-D015,"Astronaut Scientific Debriefings, 1962-1963","NASA-UAP-D015, Astronaut Scientific Debriefings, 1962-1963",PDF,NASA,R03,2026-06-12,
+R03-062,NASA-UAP-D016,"Preliminary Gemini 4 Crew Debriefing, Part I, 1965","NASA-UAP-D016, Preliminary Gemini 4 Crew Debriefing, Part I, 1965",PDF,NASA,R03,2026-06-12,
+R03-063,NASA-UAP-D017,"Preliminary Gemini 4 Crew Debriefing, Part II, 1965","NASA-UAP-D017, Preliminary Gemini 4 Crew Debriefing, Part II, 1965",PDF,NASA,R03,2026-06-12,
+R03-064,NASA-UAP-D018,"Gemini 4 Experiment Debriefing, 1967","NASA-UAP-D018, Gemini 4 Experiment Debriefing, 1967",PDF,NASA,R03,2026-06-12,
+R03-065,NASA-UAP-D019,"Gemini 5 Technical Debriefing, Part I, 1965","NASA-UAP-D019, Gemini 5 Technical Debriefing, Part I, 1965",PDF,NASA,R03,2026-06-12,
+R03-066,NASA-UAP-D020,"Gemini 5 Technical Debriefing, Part II, 1965","NASA-UAP-D020, Gemini 5 Technical Debriefing, Part II, 1965",PDF,NASA,R03,2026-06-12,
+R03-067,NASA-UAP-D021,"Gemini 7 Technical Debriefing, 1965","NASA-UAP-D021, Gemini 7 Technical Debriefing, 1965",PDF,NASA,R03,2026-06-12,
+R03-068,NASA-UAP-D022,"Gemini 9 Debriefing, 1966","NASA-UAP-D022, Gemini 9 Debriefing, 1966",PDF,NASA,R03,2026-06-12,
+R03-069,NASA-UAP-D023,"Interview Excerpt with Astronaut Gordon Cooper, 1962","NASA-UAP-D023, Interview Excerpt with Astronaut Gordon Cooper, 1962",AUD,NASA,R03,2026-06-12,1010337
+R03-070,NASA-UAP-D024,“Apollo 16 Scientific Debriefing”,"NASA-UAP-D024, “Apollo 16 Scientific Debriefing”",AUD,NASA,R03,2026-06-12,1010319
+R03-071,NASA-UAP-D025,“Apollo 16 Scientific Debriefing”,"NASA-UAP-D025, “Apollo 16 Scientific Debriefing”",AUD,NASA,R03,2026-06-12,1010336
+R03-072,USG-UAP-D001,"Congressional, White House, UFO-related Constituent Correspondence, 1998","USG-UAP-D001, Congressional, White House, UFO-related Constituent Correspondence, 1998",PDF,U.S. Government,R03,2026-06-12,
+R04-001,CIA-UAP-D020,"Memorandum on Unconventional Aircraft Sightings, 1955","CIA-UAP-D020, Memorandum on Unconventional Aircraft Sightings, 1955",PDF,CIA,R04,2026-07-10,
+R04-002,CIA-UAP-D021,"Analysis of Unconventional Aircraft Sightings, 1955","CIA-UAP-D021, Analysis of Unconventional Aircraft Sightings, 1955",PDF,CIA,R04,2026-07-10,
+R04-003,DOE-UAP-D004,"Los Alamos Conference on Aerial Phenomena, 1949","DOE-UAP-D004, Los Alamos Conference on Aerial Phenomena, 1949",PDF,Department of Energy,R04,2026-07-10,
+R04-004,DOE-UAP-D005,"Pantex Unidentified Object Incident Report, 2015","DOE-UAP-D005, Pantex Unidentified Object Incident Report, 2015",PDF,Department of Energy,R04,2026-07-10,
+R04-005,DOW-UAP-D089,"Range Fouler Debrief, Eastern United States, 2020","DOW-UAP-D089, Range Fouler Debrief, Eastern United States, 2020",PDF,Department of War,R04,2026-07-10,
+R04-006,DOW-UAP-D090,"Range Fouler Debrief, Eastern United States, 2019","DOW-UAP-D090, Range Fouler Debrief, Eastern United States, 2019",PDF,Department of War,R04,2026-07-10,
+R04-007,DOW-UAP-D091,"Range Fouler Debrief, Atlantic Ocean, 2020","DOW-UAP-D091, Range Fouler Debrief, Atlantic Ocean, 2020",PDF,Department of War,R04,2026-07-10,
+R04-008,DOW-UAP-D092,"Department of the Air Force Committee to Review Project Bluebook, 1966-1967","DOW-UAP-D092, Department of the Air Force Committee to Review Project Bluebook, 1966-1967",PDF,Department of War,R04,2026-07-10,
+R04-009,DOW-UAP-D093,"Analysis of Flying Object Incidents in the United States, 1948","DOW-UAP-D093, Analysis of Flying Object Incidents in the United States, 1948",PDF,Department of War,R04,2026-07-10,
+R04-010,DOW-UAP-D094,"Analysis of Flying Object Incidents in the United States, 1949","DOW-UAP-D094, Analysis of Flying Object Incidents in the United States, 1949",PDF,Department of War,R04,2026-07-10,
+R04-011,DOW-UAP-D095,"Joint U.S.-Canadian Aviation Projects and UFO Sighting Reports, 1954-1955","DOW-UAP-D095, Joint U.S.-Canadian Aviation Projects and UFO Sighting Reports, 1954-1955",PDF,Department of War,R04,2026-07-10,
+R04-012,DOW-UAP-D096,"Correspondence Relating to Project Blue Book, 1955","DOW-UAP-D096, Correspondence Relating to Project Blue Book, 1955",PDF,Department of War,R04,2026-07-10,
+R04-013,DOW-UAP-D097,"Project Sign Progress Report, 1948","DOW-UAP-D097, Project Sign Progress Report, 1948",PDF,Department of War,R04,2026-07-10,
+R04-014,DOW-UAP-PR024,"Unresolved UAP Report, Middle East, 2023","DOW-UAP-PR024, Unresolved UAP Report, Middle East, 2023",VID,Department of War,R04,2026-07-10,1014100
+R04-015,DOW-UAP-PR030,"Unresolved UAP Report, Middle East, 2023","DOW-UAP-PR030, Unresolved UAP Report, Middle East, 2023",VID,Department of War,R04,2026-07-10,1014102
+R04-016,DOW-UAP-PR100,"Unresolved UAP Report, Yellow Sea, 2023","DOW-UAP-PR100, Unresolved UAP Report, Yellow Sea, 2023",VID,Department of War,R04,2026-07-10,1014096
+R04-017,DOW-UAP-PR101,"Unresolved UAP Report, South China Sea, 2024","DOW-UAP-PR101, Unresolved UAP Report, South China Sea, 2024",VID,Department of War,R04,2026-07-10,1014097
+R04-018,DOW-UAP-PR102,"Unresolved UAP Report, East China Sea, 2024","DOW-UAP-PR102, Unresolved UAP Report, East China Sea, 2024",VID,Department of War,R04,2026-07-10,1014098
+R04-019,DOW-UAP-PR103,"Unresolved UAP Report, East China Sea, 2024","DOW-UAP-PR103, Unresolved UAP Report, East China Sea, 2024",VID,Department of War,R04,2026-07-10,1014099
+R04-020,DOW-UAP-PR104,"Unresolved UAP Report, Yellow Sea, 2025","DOW-UAP-PR104, Unresolved UAP Report, Yellow Sea, 2025",VID,Department of War,R04,2026-07-10,1014101
+R04-021,DOW-UAP-PR105,"Unresolved UAP Report, East China Sea, 2025","DOW-UAP-PR105, Unresolved UAP Report, East China Sea, 2025",VID,Department of War,R04,2026-07-10,1014103
+R04-022,DOW-UAP-PR106,"Unresolved UAP Report, Eastern United States, 2020","DOW-UAP-PR106, Unresolved UAP Report, Eastern United States, 2020",VID,Department of War,R04,2026-07-10,1014104
+R04-023,DOW-UAP-PR107,"Unresolved UAP Report, Eastern United States, 2020","DOW-UAP-PR107, Unresolved UAP Report, Eastern United States, 2020",VID,Department of War,R04,2026-07-10,1014105
+R04-024,DOW-UAP-PR108,"Unresolved UAP Report, Western United States, 2020","DOW-UAP-PR108, Unresolved UAP Report, Western United States, 2020",VID,Department of War,R04,2026-07-10,1014106
+R04-025,DOW-UAP-PR109,"Unresolved UAP Report, Eastern United States, 2015","DOW-UAP-PR109, Unresolved UAP Report, Eastern United States, 2015",VID,Department of War,R04,2026-07-10,1014108
+R04-026,DOW-UAP-PR110,"Unresolved UAP Report, Eastern United States, 2020","DOW-UAP-PR110, Unresolved UAP Report, Eastern United States, 2020",VID,Department of War,R04,2026-07-10,1014112
+R04-027,DOW-UAP-PR111,"Unresolved UAP Report, Eastern United States, 2020","DOW-UAP-PR111, Unresolved UAP Report, Eastern United States, 2020",VID,Department of War,R04,2026-07-10,1014114
+R04-028,DOW-UAP-PR112,"Unresolved UAP Report, Eastern United States, 2019","DOW-UAP-PR112, Unresolved UAP Report, Eastern United States, 2019",VID,Department of War,R04,2026-07-10,1014128
+R04-029,DOW-UAP-PR113,"Unresolved UAP Report, Western United States, 1996","DOW-UAP-PR113, Unresolved UAP Report, Western United States, 1996",VID,Department of War,R04,2026-07-10,1014119
+R04-030,DOW-UAP-PR114,"Unresolved UAP Report, Atlantic Ocean, 2016","DOW-UAP-PR114, Unresolved UAP Report, Atlantic Ocean, 2016",VID,Department of War,R04,2026-07-10,1014121
+R04-031,DOW-UAP-PR115,"Unresolved UAP Report, Gulf of America, 2019","DOW-UAP-PR115, Unresolved UAP Report, Gulf of America, 2019",VID,Department of War,R04,2026-07-10,1014123
+R04-032,DOW-UAP-PR116,"Unresolved UAP Report, Atlantic Ocean, 2020","DOW-UAP-PR116, Unresolved UAP Report, Atlantic Ocean, 2020",VID,Department of War,R04,2026-07-10,1014124
+R04-033,FBI-UAP-D014,"Correspondence Relating to UFO Sightings, 1967, 1974","FBI-UAP-D014, Correspondence Relating to UFO Sightings, 1967, 1974",PDF,FBI,R04,2026-07-10,
+R04-034,NASA-UAP-D026,"Apollo 14 Debriefing, 1971","NASA-UAP-D026, Apollo 14 Debriefing, 1971",AUD,NASA,R04,2026-07-10,1014107
+R04-035,NASA-UAP-D027,"Apollo 14 Debriefing (Continued), 1971","NASA-UAP-D027, Apollo 14 Debriefing (Continued), 1971",AUD,NASA,R04,2026-07-10,1014110
+R04-036,NASA-UAP-D028,"Apollo 17 Crew Medical Debriefing, 1972","NASA-UAP-D028, Apollo 17 Crew Medical Debriefing, 1972",AUD,NASA,R04,2026-07-10,1014116
+R04-037,NASA-UAP-D029,"Apollo 17 Crew Medical Debriefing (Continued), 1972","NASA-UAP-D029, Apollo 17 Crew Medical Debriefing (Continued), 1972",AUD,NASA,R04,2026-07-10,1014117
+R04-038,NASA-UAP-D030,"STS-80 Unidentified Object Image 1, 1996","NASA-UAP-D030, STS-80 Unidentified Object Image 1, 1996",IMG,NASA,R04,2026-07-10,
+R04-039,NASA-UAP-D031,"STS-80 Unidentified Object Image 2, 1996","NASA-UAP-D031, STS-80 Unidentified Object Image 2, 1996",IMG,NASA,R04,2026-07-10,
+R04-040,NASA-UAP-D032,"STS-80 Unidentified Object Image 3, 1996","NASA-UAP-D032, STS-80 Unidentified Object Image 3, 1996",IMG,NASA,R04,2026-07-10,
+R05-001,CIA-UAP-D022,"Unidentified Flying Object Reported near Puerto Rico, 1965","CIA-UAP-D022, Unidentified Flying Object Reported near Puerto Rico, 1965",PDF,CIA,R05,2026-08-07,
+R05-002,CIA-UAP-D023,Briefing Notes for Mr. Walter Elder,"CIA-UAP-D023, Briefing Notes for Mr. Walter Elder",PDF,CIA,R05,2026-08-07,
+R05-003,DOS-UAP-D001,"Diplomatic Cable, Brazil, November 14, 1963","DOS-UAP-D001, Diplomatic Cable, Brazil, November 14, 1963",PDF,Department of State,R05,2026-08-07,
+R05-004,DOS-UAP-D002,"Diplomatic Cable, Brazil, November 20, 1963","DOS-UAP-D002, Diplomatic Cable, Brazil, November 20, 1963",PDF,Department of State,R05,2026-08-07,
+R05-005,DOW-UAP-D098,"Film Analysis of Unidentified Objects, 1953","DOW-UAP-D098, Film Analysis of Unidentified Objects, 1953",PDF,Department of War,R05,2026-08-07,
+R05-006,DOW-UAP-D099,"Intelligence Review of “Ghost Rocket” Incidents, 1947","DOW-UAP-D099, Intelligence Review of “Ghost Rocket” Incidents, 1947",PDF,Department of War,R05,2026-08-07,
+R05-007,DOW-UAP-D100,"Air Materiel Command Report on Unidentified Flying Objects, 1947-1948","DOW-UAP-D100, Air Materiel Command Report on Unidentified Flying Objects, 1947-1948",PDF,Department of War,R05,2026-08-07,
+R05-008,DOW-UAP-D101,"Intelligence Information Report, Unresolved UAP Report, Gulf of Oman, 2021","DOW-UAP-D101, Intelligence Information Report, Unresolved UAP Report, Gulf of Oman, 2021",PDF,Department of War,R05,2026-08-07,
+R05-009,DOW-UAP-PR117,"Unresolved UAP Report, Gulf of Oman, 2021","DOW-UAP-PR117, Unresolved UAP Report, Gulf of Oman, 2021",VID,Department of War,R05,2026-08-07,1017793
+R05-010,DOW-UAP-PR118,"Unresolved UAP Report, Gulf of Oman, 2021","DOW-UAP-PR118, Unresolved UAP Report, Gulf of Oman, 2021",VID,Department of War,R05,2026-08-07,1017795
+R05-011,DOW-UAP-PR119,"Unresolved UAP Report, Gulf of Oman, 2021","DOW-UAP-PR119, Unresolved UAP Report, Gulf of Oman, 2021",VID,Department of War,R05,2026-08-07,1017798
+R05-012,DOW-UAP-PR120,"Unresolved UAP Report, Gulf of Oman, 2021","DOW-UAP-PR120, Unresolved UAP Report, Gulf of Oman, 2021",VID,Department of War,R05,2026-08-07,1017800
+R05-013,DOW-UAP-PR121,"Unresolved UAP Report, Gulf of Oman, 2021","DOW-UAP-PR121, Unresolved UAP Report, Gulf of Oman, 2021",VID,Department of War,R05,2026-08-07,1017802
+R05-014,DOW-UAP-PR122,"Unresolved UAP Report, Gulf of Oman, 2021","DOW-UAP-PR122, Unresolved UAP Report, Gulf of Oman, 2021",VID,Department of War,R05,2026-08-07,1017803
+R05-015,DOW-UAP-PR123,"Unresolved UAP Report, Pacific Ocean, 2019","DOW-UAP-PR123, Unresolved UAP Report, Pacific Ocean, 2019",VID,Department of War,R05,2026-08-07,1017805
+R05-016,DOW-UAP-PR124,"Unresolved UAP Report, Pacific Ocean, 2019","DOW-UAP-PR124, Unresolved UAP Report, Pacific Ocean, 2019",VID,Department of War,R05,2026-08-07,1017806
+R05-017,DOW-UAP-PR125,"Unresolved UAP Report, Pacific Ocean, 2019","DOW-UAP-PR125, Unresolved UAP Report, Pacific Ocean, 2019",VID,Department of War,R05,2026-08-07,1017788
+R05-018,DOW-UAP-PR126,"Unresolved UAP Report, Pacific Ocean, 2019","DOW-UAP-PR126, Unresolved UAP Report, Pacific Ocean, 2019",VID,Department of War,R05,2026-08-07,1017790
+R05-019,DOW-UAP-PR127,"Unresolved UAP Report, Pacific Ocean, 2019","DOW-UAP-PR127, Unresolved UAP Report, Pacific Ocean, 2019",VID,Department of War,R05,2026-08-07,1017791
+R05-020,DOW-UAP-PR134,"Unresolved UAP Report, Middle East, 2025","DOW-UAP-PR134, Unresolved UAP Report, Middle East, 2025",VID,Department of War,R05,2026-08-07,1017792
+R05-021,DOW-UAP-PR136,"Unresolved UAP Report, Middle East, 2023","DOW-UAP-PR136, Unresolved UAP Report, Middle East, 2023",VID,Department of War,R05,2026-08-07,1017796
+R05-022,DOW-UAP-PR142,"Unresolved UAP Report, Middle East, 2025","DOW-UAP-PR142, Unresolved UAP Report, Middle East, 2025",VID,Department of War,R05,2026-08-07,1017797
+R05-023,DOW-UAP-PR149,"Unresolved UAP Report, Middle East, 2023","DOW-UAP-PR149, Unresolved UAP Report, Middle East, 2023",VID,Department of War,R05,2026-08-07,1017799
+R05-024,EOP-UAP-D001,"NASC Inquiry into Bahia, Brazil Incident, November 13, 1963","EOP-UAP-D001, NASC Inquiry into Bahia, Brazil Incident, November 13, 1963",PDF,Executive Office of the President,R05,2026-08-07,
+R05-025,FBI-UAP-D024,"FD-302, “Airborne Lights and Triangle,” 2002, 2023-2024","FBI-UAP-D024, FD-302, “Airborne Lights and Triangle,” 2002, 2023-2024",PDF,FBI,R05,2026-08-07,
+R05-026,FBI-UAP-D025,"Digital Rendering, “Airborne Triangle,” 2002","FBI-UAP-D025, Digital Rendering, “Airborne Triangle,” 2002",IMG,FBI,R05,2026-08-07,
+R05-027,FBI-UAP-D026,"FD-302, “Dark Translucent Triangle,” 2023","FBI-UAP-D026, FD-302, “Dark Translucent Triangle,” 2023",PDF,FBI,R05,2026-08-07,
+R05-028,FBI-UAP-D027,"Digital Rendering, “Dark Translucent Triangle,” 2023","FBI-UAP-D027, Digital Rendering, “Dark Translucent Triangle,” 2023",PDF,FBI,R05,2026-08-07,
+R05-029,FBI-UAP-D028,"FD-302, “Dark Triangle with Lights,” 2011","FBI-UAP-D028, FD-302, “Dark Triangle with Lights,” 2011",PDF,FBI,R05,2026-08-07,
+R05-030,FBI-UAP-D029,"Digital Rendering, “Dark Triangle with Lights,” 2011","FBI-UAP-D029, Digital Rendering, “Dark Triangle with Lights,” 2011",IMG,FBI,R05,2026-08-07,
+R05-031,FBI-UAP-D030,"FD-302, “Large Triangle with Red Lights,” 2023","FBI-UAP-D030, FD-302, “Large Triangle with Red Lights,” 2023",PDF,FBI,R05,2026-08-07,
+R05-032,FBI-UAP-D031,"Digital Rendering, “Large Triangle with Red Lights,” 2023","FBI-UAP-D031, Digital Rendering, “Large Triangle with Red Lights,” 2023",IMG,FBI,R05,2026-08-07,
+R05-033,FBI-UAP-D032,"FD-302, “Slow-moving Objects,” 2026","FBI-UAP-D032, FD-302, “Slow-moving Objects,” 2026",PDF,FBI,R05,2026-08-07,
+R05-034,FBI-UAP-D033,"FD-302, “Thermally Elevated Aerial Object,” 2026","FBI-UAP-D033, FD-302, “Thermally Elevated Aerial Object,” 2026",PDF,FBI,R05,2026-08-07,
+R05-035,FBI-UAP-D037,"FD-302, “Multiple Red Lights,” 2026","FBI-UAP-D037, FD-302, “Multiple Red Lights,” 2026",PDF,FBI,R05,2026-08-07,
+R05-036,FBI-UAP-D038,"Digital Rendering 1, “Multiple Red Lights,” 2026","FBI-UAP-D038, Digital Rendering 1, “Multiple Red Lights,” 2026",PDF,FBI,R05,2026-08-07,
+R05-037,FBI-UAP-D039,"Digital Rendering 2, “Multiple Red Lights,” 2026","FBI-UAP-D039, Digital Rendering 2, “Multiple Red Lights,” 2026",PDF,FBI,R05,2026-08-07,
+R05-038,FBI-UAP-D040,"FD-302, “Multiple Red Lights,” 2026","FBI-UAP-D040, FD-302, “Multiple Red Lights,” 2026",PDF,FBI,R05,2026-08-07,
+R05-039,FBI-UAP-D041,"Digital Rendering 1, “Multiple Red Lights,” 2026","FBI-UAP-D041, Digital Rendering 1, “Multiple Red Lights,” 2026",PDF,FBI,R05,2026-08-07,
+R05-040,FBI-UAP-D042,"Digital Rendering 2, “Multiple Red Lights,” 2026","FBI-UAP-D042, Digital Rendering 2, “Multiple Red Lights,” 2026",PDF,FBI,R05,2026-08-07,
+R05-041,FBI-UAP-PR007,"“Slow-moving Objects,” 2026","FBI-UAP-PR007, “Slow-moving Objects,” 2026",VID,FBI,R05,2026-08-07,1017801
+R06-001,DOW-UAP-D102,"Project Blue Book File on Tremonton Film, Utah, 1952","DOW-UAP-D102, Project Blue Book File on Tremonton Film, Utah, 1952",PDF,Department of War,R06,2026-09-18,
+R06-002,DOW-UAP-D103,"Project Blue Book Photo File Relating to Tremonton Film, Utah, 1952","DOW-UAP-D103, Project Blue Book Photo File Relating to Tremonton Film, Utah, 1952",PDF,Department of War,R06,2026-09-18,
+R06-003,DOW-UAP-D104,"Final Personnel Record for Newhouse, Delbert C., U.S. Navy, 1957","DOW-UAP-D104, Final Personnel Record for Newhouse, Delbert C., U.S. Navy, 1957",PDF,Department of War,R06,2026-09-18,
+R06-004,DOW-UAP-D105,"U.S. Air Force Flying Discs File, 1952","DOW-UAP-D105, U.S. Air Force Flying Discs File, 1952",PDF,Department of War,R06,2026-09-18,
+R06-005,DOW-UAP-D106,"Mission Report, Iraq, 2022","DOW-UAP-D106, Mission Report, Iraq, 2022",PDF,Department of War,R06,2026-09-18,
+R06-006,DOW-UAP-D107,"Mission Report, Middle East, 2025","DOW-UAP-D107, Mission Report, Middle East, 2025",PDF,Department of War,R06,2026-09-18,
+R06-007,DOW-UAP-D108,"Mission Report, Middle East, 2025","DOW-UAP-D108, Mission Report, Middle East, 2025",PDF,Department of War,R06,2026-09-18,
+R06-008,DOW-UAP-D109,"Mission Report, Middle East, 2022","DOW-UAP-D109, Mission Report, Middle East, 2022",PDF,Department of War,R06,2026-09-18,
+R06-009,DOW-UAP-D110,"AAWSAP Statement of Objectives, July 2008","DOW-UAP-D110, AAWSAP Statement of Objectives, July 2008",PDF,Department of War,R06,2026-09-18,
+R06-010,DOW-UAP-D111,"AAWSAP Solicitation and Original Order, September 2008","DOW-UAP-D111, AAWSAP Solicitation and Original Order, September 2008",PDF,Department of War,R06,2026-09-18,
+R06-011,DOW-UAP-D112,"AAWSAP Contract Modification P00001, September 2009","DOW-UAP-D112, AAWSAP Contract Modification P00001, September 2009",PDF,Department of War,R06,2026-09-18,
+R06-012,DOW-UAP-D113,"AAWSAP Contract Modification P00002, February 2010","DOW-UAP-D113, AAWSAP Contract Modification P00002, February 2010",PDF,Department of War,R06,2026-09-18,
+R06-013,DOW-UAP-D114,"AAWSAP Contract Modification P00003, May 2010","DOW-UAP-D114, AAWSAP Contract Modification P00003, May 2010",PDF,Department of War,R06,2026-09-18,
+R06-014,DOW-UAP-D115,"AAWSAP Contract Modification P00004, May 2010","DOW-UAP-D115, AAWSAP Contract Modification P00004, May 2010",PDF,Department of War,R06,2026-09-18,
+R06-015,DOW-UAP-D116,"AAWSAP Contract Modification P00005, September 2010","DOW-UAP-D116, AAWSAP Contract Modification P00005, September 2010",PDF,Department of War,R06,2026-09-18,
+R06-016,DOW-UAP-D117,"AAWSAP DIRD, Metallic Glasses for Aerospace Applications, December 2009","DOW-UAP-D117, AAWSAP DIRD, Metallic Glasses for Aerospace Applications, December 2009",PDF,Department of War,R06,2026-09-18,
+R06-017,DOW-UAP-D118,"AAWSAP DIRD, Aerospace Applications of Programmable Matter, December 2009","DOW-UAP-D118, AAWSAP DIRD, Aerospace Applications of Programmable Matter, December 2009",PDF,Department of War,R06,2026-09-18,
+R06-018,DOW-UAP-D119,"AAWSAP DIRD, Biomaterials, January 2010","DOW-UAP-D119, AAWSAP DIRD, Biomaterials, January 2010",PDF,Department of War,R06,2026-09-18,
+R06-019,DOW-UAP-D120,"AAWSAP DIRD, Materials for Advanced Aerospace Platforms, January 2010","DOW-UAP-D120, AAWSAP DIRD, Materials for Advanced Aerospace Platforms, January 2010",PDF,Department of War,R06,2026-09-18,
+R06-020,DOW-UAP-D121,"AAWSAP DIRD, Pulsed High-Power Microwave Source Technology, January 2010","DOW-UAP-D121, AAWSAP DIRD, Pulsed High-Power Microwave Source Technology, January 2010",PDF,Department of War,R06,2026-09-18,
+R06-021,DOW-UAP-D122,"AAWSAP DIRD, Invisibility Cloaking Theory and Experiments, March 2010","DOW-UAP-D122, AAWSAP DIRD, Invisibility Cloaking Theory and Experiments, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-022,DOW-UAP-D123,"AAWSAP DIRD, Positron Aerospace Propulsion, March 2010","DOW-UAP-D123, AAWSAP DIRD, Positron Aerospace Propulsion, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-023,DOW-UAP-D124,"AAWSAP DIRD, Space Access: Where We’ve Been and Where We Could Go, March 2010","DOW-UAP-D124, AAWSAP DIRD, Space Access: Where We’ve Been and Where We Could Go, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-024,DOW-UAP-D125,"AAWSAP DIRD, Inertial Electrostatic Confinement Fusion, March 2010","DOW-UAP-D125, AAWSAP DIRD, Inertial Electrostatic Confinement Fusion, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-025,DOW-UAP-D126,"AAWSAP DIRD, Advanced Nuclear Propulsion for Manned Deep Space Missions, March 2010","DOW-UAP-D126, AAWSAP DIRD, Advanced Nuclear Propulsion for Manned Deep Space Missions, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-026,DOW-UAP-D127,"AAWSAP DIRD, An Introduction to the Statistical Drake Equation, March 2010","DOW-UAP-D127, AAWSAP DIRD, An Introduction to the Statistical Drake Equation, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-027,DOW-UAP-D128,"AAWSAP DIRD, Anomalous Acute and Subacute Field Effects on Human Biological Tissues, March 2010","DOW-UAP-D128, AAWSAP DIRD, Anomalous Acute and Subacute Field Effects on Human Biological Tissues, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-028,DOW-UAP-D129,"AAWSAP DIRD, Metallic Spintronics, March 2010","DOW-UAP-D129, AAWSAP DIRD, Metallic Spintronics, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-029,DOW-UAP-D130,"AAWSAP DIRD, Technological Approaches to Controlling External Devices, March 2010","DOW-UAP-D130, AAWSAP DIRD, Technological Approaches to Controlling External Devices, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-030,DOW-UAP-D131,"AAWSAP DIRD, The Role of Superconductors in Gravity Research, March 2010","DOW-UAP-D131, AAWSAP DIRD, The Role of Superconductors in Gravity Research, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-031,DOW-UAP-D132,"AAWSAP DIRD, Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering, March 2010","DOW-UAP-D132, AAWSAP DIRD, Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-032,DOW-UAP-D133,"AAWSAP DIRD, The Space Communication Implications of Quantum Entanglement and Nonlocality, March 2010","DOW-UAP-D133, AAWSAP DIRD, The Space Communication Implications of Quantum Entanglement and Nonlocality, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-033,DOW-UAP-D134,"AAWSAP DIRD, Maverick Inventor Versus Corporate Inventor: Where Will the Next Major Innovations Arise, March 2010","DOW-UAP-D134, AAWSAP DIRD, Maverick Inventor Versus Corporate Inventor: Where Will the Next Major Innovations Arise, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-034,DOW-UAP-D135,"AAWSAP DIRD, Antigravity for Aerospace Applications, March 2010","DOW-UAP-D135, AAWSAP DIRD, Antigravity for Aerospace Applications, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-035,DOW-UAP-D136,"AAWSAP DIRD, Biosensors and BioMEMS: A Survey of the Present Field, March 2010","DOW-UAP-D136, AAWSAP DIRD, Biosensors and BioMEMS: A Survey of the Present Field, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-036,DOW-UAP-D137,"AAWSAP DIRD, State of the Art and Evolution of High-Energy Lasers, March 2010","DOW-UAP-D137, AAWSAP DIRD, State of the Art and Evolution of High-Energy Lasers, March 2010",PDF,Department of War,R06,2026-09-18,
+R06-037,DOW-UAP-D138,"AAWSAP DIRD, Warp Drive, Dark Energy, and the Manipulation of Extra Dimensions, April 2010","DOW-UAP-D138, AAWSAP DIRD, Warp Drive, Dark Energy, and the Manipulation of Extra Dimensions, April 2010",PDF,Department of War,R06,2026-09-18,
+R06-038,DOW-UAP-D139,"AAWSAP DIRD, Traversable Wormholes, Stargates, and Negative Energy, April 2010","DOW-UAP-D139, AAWSAP DIRD, Traversable Wormholes, Stargates, and Negative Energy, April 2010",PDF,Department of War,R06,2026-09-18,
+R06-039,DOW-UAP-D140,"AAWSAP DIRD, High-Frequency Gravitational Wave Communications, April 2010","DOW-UAP-D140, AAWSAP DIRD, High-Frequency Gravitational Wave Communications, April 2010",PDF,Department of War,R06,2026-09-18,
+R06-040,DOW-UAP-D141,"AAWSAP DIRD, Metamaterials for Aerospace Applications, April 2010","DOW-UAP-D141, AAWSAP DIRD, Metamaterials for Aerospace Applications, April 2010",PDF,Department of War,R06,2026-09-18,
+R06-041,DOW-UAP-D142,"AAWSAP DIRD, Concepts for Extracting Energy from the Quantum Vacuum, April 2010","DOW-UAP-D142, AAWSAP DIRD, Concepts for Extracting Energy from the Quantum Vacuum, April 2010",PDF,Department of War,R06,2026-09-18,
+R06-042,DOW-UAP-D143,"AAWSAP DIRD, Laser Lightcraft Nanosatellites, November 2010","DOW-UAP-D143, AAWSAP DIRD, Laser Lightcraft Nanosatellites, November 2010",PDF,Department of War,R06,2026-09-18,
+R06-043,DOW-UAP-D144,"AAWSAP DIRD, Cockpits in the Era of Breakthrough Flight, November 2010","DOW-UAP-D144, AAWSAP DIRD, Cockpits in the Era of Breakthrough Flight, November 2010",PDF,Department of War,R06,2026-09-18,
+R06-044,DOW-UAP-D145,"AAWSAP DIRD, Aneutronic Fusion Propulsion I, November 2010","DOW-UAP-D145, AAWSAP DIRD, Aneutronic Fusion Propulsion I, November 2010",PDF,Department of War,R06,2026-09-18,
+R06-045,DOW-UAP-D146,"AAWSAP DIRD, Aneutronic Fusion Propulsion II, November 2010","DOW-UAP-D146, AAWSAP DIRD, Aneutronic Fusion Propulsion II, November 2010",PDF,Department of War,R06,2026-09-18,
+R06-046,DOW-UAP-D147,"AAWSAP DIRD, Ultracapacitors as Energy and Power Storage Devices, November 2010","DOW-UAP-D147, AAWSAP DIRD, Ultracapacitors as Energy and Power Storage Devices, November 2010",PDF,Department of War,R06,2026-09-18,
+R06-047,DOW-UAP-D148,"AAWSAP DIRD, Detection and High-Resolution Tracking of Vehicles at Hypersonic Velocities, November 2010","DOW-UAP-D148, AAWSAP DIRD, Detection and High-Resolution Tracking of Vehicles at Hypersonic Velocities, November 2010",PDF,Department of War,R06,2026-09-18,
+R06-048,DOW-UAP-D149,"AAWSAP DIRD, MHD Air Breathing Propulsion and Power for Aerospace Applications, November 2010","DOW-UAP-D149, AAWSAP DIRD, MHD Air Breathing Propulsion and Power for Aerospace Applications, November 2010",PDF,Department of War,R06,2026-09-18,
+R06-049,DOW-UAP-D150,"AAWSAP DIRD, Quantum Computing and Utilizing Organic Molecules in Automation Technology, December 2010","DOW-UAP-D150, AAWSAP DIRD, Quantum Computing and Utilizing Organic Molecules in Automation Technology, December 2010",PDF,Department of War,R06,2026-09-18,
+R06-050,DOW-UAP-D151,"AAWSAP DIRD, Cognitive Limits on Simultaneous Control of Multiple Unmanned Spacecraft, December 2010","DOW-UAP-D151, AAWSAP DIRD, Cognitive Limits on Simultaneous Control of Multiple Unmanned Spacecraft, December 2010",PDF,Department of War,R06,2026-09-18,
+R06-051,DOW-UAP-D152,"AAWSAP DIRD, Negative Mass Propulsion, January 2011","DOW-UAP-D152, AAWSAP DIRD, Negative Mass Propulsion, January 2011",PDF,Department of War,R06,2026-09-18,
+R06-052,DOW-UAP-D153,"AAWSAP DIRD, Quantum Tomography of Negative Energy States in the Vacuum, January 2011","DOW-UAP-D153, AAWSAP DIRD, Quantum Tomography of Negative Energy States in the Vacuum, January 2011",PDF,Department of War,R06,2026-09-18,
+R06-053,DOW-UAP-D154,"Transcript of a Presentation by Captain Edward J. Ruppelt, 1952","DOW-UAP-D154, Transcript of a Presentation by Captain Edward J. Ruppelt, 1952",PDF,Department of War,R06,2026-09-18,
+R06-054,DOW-UAP-PR130,"Unresolved UAP Report, Iraq, 2022","DOW-UAP-PR130, Unresolved UAP Report, Iraq, 2022",PDF,Department of War,R06,2026-09-18,
+R06-055,DOW-UAP-PR131,"Unresolved UAP Report, Iraq, 2022","DOW-UAP-PR131, Unresolved UAP Report, Iraq, 2022",PDF,Department of War,R06,2026-09-18,
+R06-056,DOW-UAP-PR133,"Unresolved UAP Report, Middle East, 2025","DOW-UAP-PR133, Unresolved UAP Report, Middle East, 2025",VID,Department of War,R06,2026-09-18,1023396
+R06-057,DOW-UAP-PR135,"Unresolved UAP Report, Middle East, 2025","DOW-UAP-PR135, Unresolved UAP Report, Middle East, 2025",VID,Department of War,R06,2026-09-18,1023397
+R06-058,DOW-UAP-PR140,"Unresolved UAP Report, Middle East, 2022","DOW-UAP-PR140, Unresolved UAP Report, Middle East, 2022",VID,Department of War,R06,2026-09-18,1023398
+R06-059,DOW-UAP-PR141,"Unresolved UAP Report, Middle East, 2022","DOW-UAP-PR141, Unresolved UAP Report, Middle East, 2022",VID,Department of War,R06,2026-09-18,1023400
+R06-060,DOW-UAP-PR143,"Unresolved UAP Report, Yellow Sea, 2023","DOW-UAP-PR143, Unresolved UAP Report, Yellow Sea, 2023",VID,Department of War,R06,2026-09-18,1023403
+R06-061,DOW-UAP-PR144,"Unresolved UAP Report, Yellow Sea, 2023","DOW-UAP-PR144, Unresolved UAP Report, Yellow Sea, 2023",VID,Department of War,R06,2026-09-18,1023404
+R06-062,DOW-UAP-PR148,"Unresolved UAP Report, East China Sea, 2023","DOW-UAP-PR148, Unresolved UAP Report, East China Sea, 2023",VID,Department of War,R06,2026-09-18,1023405
+R06-063,DOW-UAP-PR150,"Unresolved UAP Report, Yellow Sea, 2023","DOW-UAP-PR150, Unresolved UAP Report, Yellow Sea, 2023",VID,Department of War,R06,2026-09-18,1023406
+R06-064,DOW-UAP-PR151,"Unresolved UAP Report, Yellow Sea, 2023","DOW-UAP-PR151, Unresolved UAP Report, Yellow Sea, 2023",VID,Department of War,R06,2026-09-18,1023408
+R06-065,DOW-UAP-PR152,"Unresolved UAP Report, Yellow Sea, 2023","DOW-UAP-PR152, Unresolved UAP Report, Yellow Sea, 2023",VID,Department of War,R06,2026-09-18,1023410
+R06-066,DOW-UAP-PR159,"Historical Film of Reported UFOs, Utah, 1952","DOW-UAP-PR159, Historical Film of Reported UFOs, Utah, 1952",VID,Department of War,R06,2026-09-18,1023402
+R06-067,DOW-UAP-PR160,"Presentation by Captain Edward J. Ruppelt, 1952","DOW-UAP-PR160, Presentation by Captain Edward J. Ruppelt, 1952",AUD,Department of War,R06,2026-09-18,1023407
+R06-068,LLE-UAP-D001,"Transcript of an Unresolved UAP Report, Colorado, October 2023","LLE-UAP-D001, Transcript of an Unresolved UAP Report, Colorado, October 2023",PDF,Local Law Enforcement,R06,2026-09-18,
+R06-069,LLE-UAP-D002,"Transcript of an Unresolved UAP Report, Colorado, October 2023","LLE-UAP-D002, Transcript of an Unresolved UAP Report, Colorado, October 2023",PDF,Local Law Enforcement,R06,2026-09-18,
+R06-070,LLE-UAP-D003,"Transcript of an Unresolved UAP Report, Colorado, October 2023","LLE-UAP-D003, Transcript of an Unresolved UAP Report, Colorado, October 2023",PDF,Local Law Enforcement,R06,2026-09-18,
+R06-071,LLE-UAP-D004,"Transcript of an Unresolved UAP Report, Colorado, January 2024","LLE-UAP-D004, Transcript of an Unresolved UAP Report, Colorado, January 2024",PDF,Local Law Enforcement,R06,2026-09-18,
+R06-072,LLE-UAP-PR001,"Unresolved UAP Report, Colorado, 2023","LLE-UAP-PR001, Unresolved UAP Report, Colorado, 2023",VID,Local Law Enforcement,R06,2026-09-18,1023409
+R06-073,LLE-UAP-PR002,"Unresolved UAP Report, Colorado, October 2023","LLE-UAP-PR002, Unresolved UAP Report, Colorado, October 2023",VID,Local Law Enforcement,R06,2026-09-18,1023412
+R06-074,LLE-UAP-PR003,"Unresolved UAP Report, Colorado, October 2023","LLE-UAP-PR003, Unresolved UAP Report, Colorado, October 2023",VID,Local Law Enforcement,R06,2026-09-18,1023414
+R06-075,LLE-UAP-PR004,"Unresolved UAP Report, Colorado, January 2024","LLE-UAP-PR004, Unresolved UAP Report, Colorado, January 2024",VID,Local Law Enforcement,R06,2026-09-18,1023416
+R07-001,DOW-UAP-D155,"Air Intelligence Information Report, Saudi Arabia, 1957","DOW-UAP-D155, Air Intelligence Information Report, Saudi Arabia, 1957",PDF,Department of War,R07,2026-10-23,
+R07-002,DOW-UAP-D156,"Air Intelligence Information Report, Guam, 1956","DOW-UAP-D156, Air Intelligence Information Report, Guam, 1956",PDF,Department of War,R07,2026-10-23,
+R07-003,DOW-UAP-D157,"Air Intelligence Information Report, Italy, 1952","DOW-UAP-D157, Air Intelligence Information Report, Italy, 1952",PDF,Department of War,R07,2026-10-23,
+R07-004,DOW-UAP-D158,"Flying Object Report, Canada, 1953","DOW-UAP-D158, Flying Object Report, Canada, 1953",PDF,Department of War,R07,2026-10-23,
+R07-005,DOW-UAP-D159,"Air Intelligence Information Report, Germany, 1953","DOW-UAP-D159, Air Intelligence Information Report, Germany, 1953",PDF,Department of War,R07,2026-10-23,
+R07-006,DOW-UAP-D160,"Air Intelligence Information Report, Morocco, 1953","DOW-UAP-D160, Air Intelligence Information Report, Morocco, 1953",PDF,Department of War,R07,2026-10-23,
+R07-007,DOW-UAP-D161,"Air Intelligence Information Report, Alaska, 1953","DOW-UAP-D161, Air Intelligence Information Report, Alaska, 1953",PDF,Department of War,R07,2026-10-23,
+R07-008,DOW-UAP-D162,"Air Intelligence Information Report, Alaska, 1953","DOW-UAP-D162, Air Intelligence Information Report, Alaska, 1953",PDF,Department of War,R07,2026-10-23,
+R07-009,DOW-UAP-D163,"Air Intelligence Information Report, Sweden, 1953","DOW-UAP-D163, Air Intelligence Information Report, Sweden, 1953",PDF,Department of War,R07,2026-10-23,
+R07-010,DOW-UAP-D164,"Flying Object Report, Indiana, 1953","DOW-UAP-D164, Flying Object Report, Indiana, 1953",PDF,Department of War,R07,2026-10-23,
+R07-011,DOW-UAP-D166,"MUFON Reports Prepared for BAASS, November 2008","DOW-UAP-D166, MUFON Reports Prepared for BAASS, November 2008",PDF,Department of War,R07,2026-10-23,
+R07-012,DOW-UAP-D167,"Project Capella, December 2008","DOW-UAP-D167, Project Capella, December 2008",PDF,Department of War,R07,2026-10-23,
+R07-013,DOW-UAP-D168,"BAASS Project Management Plan, December 2008","DOW-UAP-D168, BAASS Project Management Plan, December 2008",PDF,Department of War,R07,2026-10-23,
+R07-014,DOW-UAP-D169,"BAASS Monthly Report, March 2009","DOW-UAP-D169, BAASS Monthly Report, March 2009",PDF,Department of War,R07,2026-10-23,
+R07-015,DOW-UAP-D170,"BAASS Monthly Report, April 2009","DOW-UAP-D170, BAASS Monthly Report, April 2009",PDF,Department of War,R07,2026-10-23,
+R07-016,DOW-UAP-D171,"BAASS Monthly Report, June 2009","DOW-UAP-D171, BAASS Monthly Report, June 2009",PDF,Department of War,R07,2026-10-23,
+R07-017,DOW-UAP-D173,"BAASS Monthly Report, November 2009","DOW-UAP-D173, BAASS Monthly Report, November 2009",PDF,Department of War,R07,2026-10-23,
+R07-018,DOW-UAP-D174,"Utah Ranch Investigation Report, April 2010","DOW-UAP-D174, Utah Ranch Investigation Report, April 2010",PDF,Department of War,R07,2026-10-23,
+R07-019,DOW-UAP-D175,"BAASS Self-Assessment of UAP Analysis Capabilities, November 2010","DOW-UAP-D175, BAASS Self-Assessment of UAP Analysis Capabilities, November 2010",PDF,Department of War,R07,2026-10-23,
+R07-020,DOW-UAP-D176,"Triangular UAP AARO Memorandum for Record, 2026","DOW-UAP-D176, Triangular UAP AARO Memorandum for Record, 2026",PDF,Department of War,R07,2026-10-23,
+R07-021,DOW-UAP-D177,"Unresolved UAP Report, Catalina Island, 1955","DOW-UAP-D177, Unresolved UAP Report, Catalina Island, 1955",PDF,Department of War,R07,2026-10-23,
+R07-022,DOW-UAP-D178,"Unresolved UAP Report, Catalina Island, 1953","DOW-UAP-D178, Unresolved UAP Report, Catalina Island, 1953",PDF,Department of War,R07,2026-10-23,
+R07-023,DOW-UAP-D179,"Air Intelligence Information Report, Catalina Island, 1952","DOW-UAP-D179, Air Intelligence Information Report, Catalina Island, 1952",PDF,Department of War,R07,2026-10-23,
+R07-024,DOW-UAP-D180,"Final Personnel Record for McCoy, Howard M., U.S. Air Force, 1954","DOW-UAP-D180, Final Personnel Record for McCoy, Howard M., U.S. Air Force, 1954",PDF,Department of War,R07,2026-10-23,
+R07-025,DOW-UAP-D181,"Unresolved UAP Report, Catalina Island, 1949","DOW-UAP-D181, Unresolved UAP Report, Catalina Island, 1949",PDF,Department of War,R07,2026-10-23,
+R07-026,EOP-UAP-D002,"Memorandum on Interagency Coordination for the Recovery of Foreign Materiel, May 1963","EOP-UAP-D002, Memorandum on Interagency Coordination for the Recovery of Foreign Materiel, May 1963",PDF,Executive Office of the President,R07,2026-10-23,
+R07-027,FBI-UAP-D043,"FD-302, Unidentified Aerial Object Observation Report, 2026","FBI-UAP-D043, FD-302, Unidentified Aerial Object Observation Report, 2026",PDF,FBI,R07,2026-10-23,
+R07-028,USG-UAP-D002,"Interagency Correspondence Concerning Space Fragments, 1962-1964","USG-UAP-D002, Interagency Correspondence Concerning Space Fragments, 1962-1964",PDF,U.S. Government,R07,2026-10-23,
+R08-001,CIA-UAP-D024,"Approval in Principle, Research Concerned with UFOs, 1952","CIA-UAP-D024, Approval in Principle, Research Concerned with UFOs, 1952",PDF,CIA,R08,2026-11-20,
+R08-002,CIA-UAP-D025,"Proposal to Consider Psychological Warfare Implications of UFO-Related Issues, 1952","CIA-UAP-D025, Proposal to Consider Psychological Warfare Implications of UFO-Related Issues, 1952",PDF,CIA,R08,2026-11-20,
+R08-003,CIA-UAP-D026,"Summary Assessment of “Flying Saucers,” 1952","CIA-UAP-D026, Summary Assessment of “Flying Saucers,” 1952",PDF,CIA,R08,2026-11-20,
+R08-004,CIA-UAP-D027,"Office of Scientific Intelligence Briefing on “Flying Saucers,” 1952","CIA-UAP-D027, Office of Scientific Intelligence Briefing on “Flying Saucers,” 1952",PDF,CIA,R08,2026-11-20,
+R08-005,CIA-UAP-D028,"Assessment of National Security Issues Relating to “Flying Saucers,” 1952","CIA-UAP-D028, Assessment of National Security Issues Relating to “Flying Saucers,” 1952",PDF,CIA,R08,2026-11-20,
+R08-006,CIA-UAP-D029,"Official Diary Entry on “Flying Saucers,” 1952","CIA-UAP-D029, Official Diary Entry on “Flying Saucers,” 1952",PDF,CIA,R08,2026-11-20,
+R08-007,DOW-UAP-D165,"Unresolved Radar Detection, North America, 2023","DOW-UAP-D165, Unresolved Radar Detection, North America, 2023",PDF,Department of War,R08,2026-11-20,
+R08-008,DOW-UAP-D172,"BAASS Ten-Month Report, July 2009","DOW-UAP-D172, BAASS Ten-Month Report, July 2009",PDF,Department of War,R08,2026-11-20,
+R08-009,DOW-UAP-D182,"AAWSAP Statement of Work, August 2008","DOW-UAP-D182, AAWSAP Statement of Work, August 2008",PDF,Department of War,R08,2026-11-20,
+R08-010,DOW-UAP-D183,"Correspondence from Senator Harry Reid, June 2009","DOW-UAP-D183-Correspondence from Senator Harry Reid, June 2009",PDF,Department of War,R08,2026-11-20,
+R08-011,DOW-UAP-D184,"AAWSAP Talking Paper for Senator Reid Engagement, May 2009","DOW-UAP-D184, AAWSAP Talking Paper for Senator Reid Engagement, May 2009",PDF,Department of War,R08,2026-11-20,
+R08-012,DOW-UAP-D185,"Review of AAWSAP Special Access Program Request, November 2009","DOW-UAP-D185, Review of AAWSAP Special Access Program Request, November 2009",PDF,Department of War,R08,2026-11-20,
+R08-013,DOW-UAP-D186,"DIA Information Memorandum on AATIP (AAWSAP), December 2010","DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP), December 2010",PDF,Department of War,R08,2026-11-20,
+R08-014,DOW-UAP-D187,"DIA Talking Paper for Senator Reid Engagement, January 2009","DOW-UAP-D187, DIA Talking Paper for Senator Reid Engagement, January 2009",PDF,Department of War,R08,2026-11-20,
+R08-015,DOW-UAP-D188,Review of AAWSAP Contract Deliverables October 2009,"DOW-UAP-D188, Review of AAWSAP Contract Deliverables October 2009",PDF,Department of War,R08,2026-11-20,
+R08-016,DOW-UAP-D189,"Air Intelligence Information Report, Virginia, 1957","DOW-UAP-D189, Air Intelligence Information Report, Virginia, 1957",PDF,Department of War,R08,2026-11-20,
+R08-017,DOW-UAP-D190,"Air Intelligence Information Report, Massachusetts, 1957","DOW-UAP-D190, Air Intelligence Information Report, Massachusetts, 1957",PDF,Department of War,R08,2026-11-20,
+R08-018,DOW-UAP-D191,"Air Intelligence Information Report, Texas, 1957","DOW-UAP-D191, Air Intelligence Information Report, Texas, 1957",PDF,Department of War,R08,2026-11-20,
+R08-019,DOW-UAP-D192,"Air Intelligence Information Report, Nebraska, 1957","DOW-UAP-D192, Air Intelligence Information Report, Nebraska, 1957",PDF,Department of War,R08,2026-11-20,
+R08-020,DOW-UAP-D193,"Air Intelligence Information Report, New Mexico, 1957","DOW-UAP-D193, Air Intelligence Information Report, New Mexico, 1957",PDF,Department of War,R08,2026-11-20,
+R08-021,DOW-UAP-D194,"Air Intelligence Information Report, New Mexico, 1957","DOW-UAP-D194, Air Intelligence Information Report, New Mexico, 1957",PDF,Department of War,R08,2026-11-20,
+R08-022,DOW-UAP-D195,"Air Intelligence Information Report, New Mexico, 1957","DOW-UAP-D195, Air Intelligence Information Report, New Mexico, 1957",PDF,Department of War,R08,2026-11-20,
+R08-023,DOW-UAP-D196,"Air Intelligence Information Report, Washington, 1957","DOW-UAP-D196, Air Intelligence Information Report, Washington, 1957",PDF,Department of War,R08,2026-11-20,
+R08-024,DOW-UAP-D197,"Air Intelligence Information Report, Michigan, 1957","DOW-UAP-D197, Air Intelligence Information Report, Michigan, 1957",PDF,Department of War,R08,2026-11-20,
+R08-025,DOW-UAP-D198,"Air Intelligence Information Report, Japan, 1957","DOW-UAP-D198, Air Intelligence Information Report, Japan, 1957",PDF,Department of War,R08,2026-11-20,
+R08-026,DOW-UAP-D199,"Air Intelligence Information Report, Iran, 1957","DOW-UAP-D199, Air Intelligence Information Report, Iran, 1957",PDF,Department of War,R08,2026-11-20,
+R08-027,DOW-UAP-D200,"Air Intelligence Information Report, Peru, 1957","DOW-UAP-D200, Air Intelligence Information Report, Peru, 1957",PDF,Department of War,R08,2026-11-20,
+R08-028,DOW-UAP-D201,"Air Intelligence Information Report, Iran, 1957","DOW-UAP-D201, Air Intelligence Information Report, Iran, 1957",PDF,Department of War,R08,2026-11-20,
+R08-029,DOW-UAP-D202,"Air Intelligence Information Report, Peru, 1957","DOW-UAP-D202, Air Intelligence Information Report, Peru, 1957",PDF,Department of War,R08,2026-11-20,
+R08-030,DOW-UAP-D203,"Air Intelligence Information Report, California, 1957","DOW-UAP-D203, Air Intelligence Information Report, California, 1957",PDF,Department of War,R08,2026-11-20,
+R08-031,DOW-UAP-D204,"Air Intelligence Information Report, Virginia, 1957","DOW-UAP-D204, Air Intelligence Information Report, Virginia, 1957",PDF,Department of War,R08,2026-11-20,
+R08-032,DOW-UAP-D205,"Air Intelligence Information Report, Japan, 1956","DOW-UAP-D205, Air Intelligence Information Report, Japan, 1956",PDF,Department of War,R08,2026-11-20,
+R08-033,DOW-UAP-D206,"Unresolved UAP Report, California, 1953","DOW-UAP-D206, Unresolved UAP Report, California, 1953",PDF,Department of War,R08,2026-11-20,
+R08-034,DOW-UAP-D207,"Unresolved UAP Report, California, 1956","DOW-UAP-D207, Unresolved UAP Report, California, 1956",PDF,Department of War,R08,2026-11-20,
+R08-035,DOW-UAP-D208,"Unresolved UAP Report, California, 1965","DOW-UAP-D208, Unresolved UAP Report, California, 1965",PDF,Department of War,R08,2026-11-20,
+R08-036,DOW-UAP-D209,"Unresolved UAP Report, California, 1955","DOW-UAP-D209, Unresolved UAP Report, California, 1955",PDF,Department of War,R08,2026-11-20,
+R08-037,DOW-UAP-D210,"Unresolved UAP Report, California, 1957","DOW-UAP-D210, Unresolved UAP Report, California, 1957",PDF,Department of War,R08,2026-11-20,
+R08-038,DOW-UAP-D211,"Unresolved UAP Report, California, 1956","DOW-UAP-D211, Unresolved UAP Report, California, 1956",PDF,Department of War,R08,2026-11-20,
+R08-039,DOW-UAP-D212,"Unresolved UAP Report, California, 1966","DOW-UAP-D212, Unresolved UAP Report, California, 1966",PDF,Department of War,R08,2026-11-20,
+R08-040,DOW-UAP-D213,"Unresolved UAP Report, California, 1949","DOW-UAP-D213, Unresolved UAP Report, California, 1949",PDF,Department of War,R08,2026-11-20,
+R08-041,DOW-UAP-PR166,"Unresolved UAP Report, Middle East, 2020","DOW-UAP-PR166, Unresolved UAP Report, Middle East, 2020",VID,Department of War,R08,2026-11-20,1030270
+R08-042,DOW-UAP-PR168,"Unresolved UAP Report, Middle East, 2026","DOW-UAP-PR168, Unresolved UAP Report, Middle East, 2026",VID,Department of War,R08,2026-11-20,1030274
+R08-043,DOW-UAP-PR169,"Unresolved UAP Report, Middle East, 2023","DOW-UAP-PR169, Unresolved UAP Report, Middle East, 2023",VID,Department of War,R08,2026-11-20,1030277

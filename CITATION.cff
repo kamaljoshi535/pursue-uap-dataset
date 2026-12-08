@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "PURSUE Declassified UAP Files: Open Index"
+version: "1.0"
+date-released: "2026-12-08"
+authors:
+  - name: "SkyLens"
+    website: "https://skylens.yantraai.app/"
+url: "https://skylens.yantraai.app/uap.html"
+license: CC-BY-4.0
+keywords:
+  - UAP
+  - UFO
+  - PURSUE
+  - declassified
+  - open data
+abstract: >-
+  Machine-readable index of all 521 declassified U.S. government UAP records
+  released under the PURSUE program (Releases 1-8, May-November 2026), compiled
+  from the official war.gov database, with stable record IDs.
