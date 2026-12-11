@@ -1,7 +1,7 @@
 # PURSUE Declassified UAP Files: Open Index
 
-A clean, machine-readable index of all **521 declassified U.S. government UAP (UFO)
-records** released under the PURSUE program (Releases 1–8, May–November 2026),
+A clean, machine-readable index of all **602 declassified U.S. government UAP (UFO)
+records** released under the PURSUE program (Releases 1–9, May–December 2026),
 compiled from the official [war.gov UAP database](https://www.war.gov/UFO/).
 
 Browse every record with search, filters and source links in the
@@ -12,11 +12,11 @@ Browse every record with search, filters and source links in the
 
 | | |
 |---|---|
-| Records | 521 |
-| Releases | 8 (R01 2026-05-08 → R08 2026-11-20) |
+| Records | 602 |
+| Releases | 9 (R01 2026-05-08 → R09 2026-12-11) |
 | Formats | [CSV](data/pursue_uap_files.csv) · [JSON](data/pursue_uap_files.json) |
-| File types | 338 PDF · 137 video · 30 image · 16 audio |
-| Agencies | Department of War 319 · FBI 105 · NASA 40 · CIA 29 · Department of State 9 · local law enforcement 8 · others |
+| File types | 416 PDF · 137 video · 30 image · 19 audio |
+| Agencies | Department of War 386 · FBI 105 · NASA 40 · CIA 29 · Federal Aviation Administration 12 · Department of State 9 · local law enforcement 8 · others |
 
 ### Records per release
 
@@ -30,6 +30,7 @@ Browse every record with search, filters and source links in the
 | R06 | 2026-09-18 | 75 |
 | R07 | 2026-10-23 | 28 |
 | R08 | 2026-11-20 | 43 |
+| R09 | 2026-12-11 | 81 |
 
 ## Fields
 
@@ -41,7 +42,7 @@ Browse every record with search, filters and source links in the
 | `raw_title` | Title exactly as published in the official database. |
 | `type` | `PDF`, `VID` (video), `IMG` (image) or `AUD` (audio). |
 | `agency` | Originating agency as listed by the source. |
-| `release` | PURSUE release (`R01`–`R08`). |
+| `release` | PURSUE release (`R01`–`R09`). |
 | `release_date` | Date the release was published (ISO 8601). |
 | `dvids_video_id` | DVIDS video ID where the source provides one. |
 
@@ -78,13 +79,14 @@ print(df["agency"].value_counts())
 
 See [CITATION.cff](CITATION.cff), or:
 
-> SkyLens (2026). *PURSUE Declassified UAP Files: Open Index* (v1.0, Releases 1–8).
+> SkyLens (2026). *PURSUE Declassified UAP Files: Open Index* (v1.1, Releases 1–9).
 > https://skylens.yantraai.app/uap.html
 
 ## Updates
 
 New PURSUE releases are added to the SkyLens archive as they are published. This
-repository is versioned per release batch; v1.0 covers R01–R08.
+repository is versioned per release batch; v1.0 covered R01–R08, v1.1 (2026-12-11) adds R09.
+Existing `record_id`s never change; new releases get new IDs.
 
 Maintained by [SkyLens](https://skylens.yantraai.app/), a free satellite tracker
 and UAP records browser built by [YantraAI](https://www.yantraai.com/).
